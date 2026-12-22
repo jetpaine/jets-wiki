@@ -31,6 +31,10 @@ The ward notice[^notice] and the works' record of two new hands who said they ca
 
 Missing relatives, [The missing ships](the-missing-ships.html) and the death toll are reported subjects of conversation.[^stall] The four trillion figure repeated at stalls has no official source: see [The Exile § The death toll](the-exile.html#the-death-toll).
 
+By the evening of Day 10 the claim of [The Missing One Eleven](the-missing-one-eleven.html) had led to at least one stall fight in Harbour ward.[^watchbook]
+
+[^watchbook]: [Harbour ward watch book, Day 10](../sources/harbour-ward-watch-book-day-10.html). Grade B2.
+
 Stall talk shows what people are saying, not what happened. A folklorist's earlier study of [Water-stalls](../history/water-stalls.html) observed retold tales picking up names and closer witnesses as they travelled; it is an observation from a few towns, not a law.[^teague]
 
 [^teague]: [Orlan Teague, "Talk at the Water-stalls"](../sources/orlan-teague-talk-at-the-water-stalls.html). Grade B3.

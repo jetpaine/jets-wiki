@@ -29,6 +29,14 @@ The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of t
 
 [^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
 
+## Questions about the ships
+
+On Day 10 an unsigned broadsheet claiming that 111 rebel ships escaped, "the Missing One Eleven", told readers to ask their delegates about them.[^broadsheet] The broadsheet gives no source for the number. The Clerks report that several delegates have been asked, that they hold no paper supporting that number, and that any delegate may move under Article 7 to call for the returns behind Defence Command's figure, in closed session if need be.[^clerks] No such motion is recorded here. See [The missing ships](../events/the-missing-ships.html).
+
+[^broadsheet]: [Broadsheet, "The Missing One Eleven"](../sources/broadsheet-the-missing-one-eleven.html). Grade E5.
+
+[^clerks]: [Clerks' notice on questions from citizens, Day 10](../sources/clerks-notice-on-questions-from-citizens-day-10.html). Grade B2.
+
 [^charter]: [Charter of the Union, articles on the Count and the Council](../sources/charter-of-the-union-articles-on-the-count-and-the-council.html), Article 7. Grade A2.
 [^order]: [Order paper of the Assembly of Delegates, Day 10](../sources/order-paper-of-the-assembly-of-delegates-day-10.html). Grade B2.
 {% endraw %}

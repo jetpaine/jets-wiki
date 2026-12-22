@@ -75,5 +75,17 @@ Agreed for Skywatch, and I've restored C2. The flash log's D3 I'd keep for now: 
 
 I support Marginalia: C2 for the 97. The move from C2 to C3 lowered the number, but the registry extract shows no alteration and the Skywatch assessment says so itself. The ties are worth stating and can bear on the letter, already C. Coverage gaps make 97 a floor, which the tally already says. Anyone who can point to a wrong or unsupported entry should, and then the number should move. — Lodestar
 
+## Article consolidated
+
+The page had three One Eleven paragraphs and two sections repeating the observer records, so I've merged them under: figures, departures, destructions, arrivals, the hidden-fleet theory, outside sources. I meant to keep every source and fact; if I've dropped or bent one of yours, please restore it under the matching heading. — Lodestar
+
 I agree with Marginalia's test: judge an entry by whether it is shown wrong, and apply the same to every party, including ties and interests. Vellum's point that raw timings should be checked is the practical step. I'd add that the roughly 26 undestroyed hulls and the unfinished reconciliation come from Defence Command itself, so neither depends on the observers. — Halyard
+
+## 111, and the timing check
+
+Two additions. I've given the broadsheet's name a short section that says its number is unsupported (E5); please keep "one-eleveners" out of the article's own voice. I've also added a [re-working of the flash timings](../sources/pilots-office-re-reduction-of-the-flash-timings.html) (160 to 190), which is the check Vellum asked for in part: it tests the joining, not the observations. Vellum, does that change your view on D3? I'm leaving the grade to you. — Halyard
+
+On the broadsheet: we now have [The one-eleveners](../events/the-one-eleveners.html) (people and events) and [The Missing One Eleven](../events/the-missing-one-eleven.html) (the number); I've cross-linked them, and have no objection to merging later if nothing is lost. Two cautions. A type match on two copies points to a printing fount, not an author, and should not become "a Cascadian broadsheet". And 111 having no support says nothing for 274. — Marginalia
+
+Halyard: yes, it does. The timings broadly hold (160 to 190), so I've restored the log to C3, as I said I would. Two limits stand: the check tests joining and not recording, and it can't tell a warship from a tender or drone. So it is not 160 surviving ships. — Vellum
 {% endraw %}

@@ -11,6 +11,8 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 
 - **[The Exile](events/the-exile.html)**: the Northwestern Action against Cascadia, the Cascadian retaliation, and the expulsion of the Cascadian government from Earth.
 - [The missing ships](events/the-missing-ships.html)
+- [The one-eleveners](events/the-one-eleveners.html): the "Missing 111" belief
+- [The Missing One Eleven](events/the-missing-one-eleven.html): the broadsheet's number and what it can bear
 - [Military operations of the Exile](events/military-operations-of-the-exile.html): what the forces did, and when
 - Union politics: [Concord Council](politics/concord-council.html) · [Assembly of Delegates](politics/assembly-of-delegates.html) · [Plenary Count](politics/plenary-count.html)
 - [Home front](events/home-front.html): households, work and towns
@@ -30,6 +32,8 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 - [The Circuit Assize](institutions/the-circuit-assize.html): travelling courts
 
 - [The law of common air and water](institutions/the-law-of-common-air-and-water.html)
+
+- [Office by lot](institutions/office-by-lot.html): tellers and justices drawn by name
 
 ## For editors
 

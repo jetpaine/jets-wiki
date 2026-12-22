@@ -29,6 +29,16 @@ Defence Command reported the figure.[^defence] The photographed claims return gi
 
 The Skywatch tally and station log are one network.[^tally][^stations] The jump-flash log was compiled by a different group, but partly from stations that also report to Skywatch.[^flash][^shared] **Witnesses: two groups, not fully independent.**
 
+A later re-working by two navigation examiners puts the tracks past 20 AU at not fewer than 160 and no more than 190.[^rework] It uses the compilers' own timings, so it checks the joining and adds no new observation.
+
+[^rework]: [Pilots' Office re-reduction of the flash timings](../sources/pilots-office-re-reduction-of-the-flash-timings.html). Grade C2.
+
+## The Missing One Eleven
+
+One unsigned broadsheet gives the number and shows no working.[^sheet] Copies, chalked numbers and talk repeat it. **Witnesses to 111 ships: none identified.** See [The Missing One Eleven](the-missing-one-eleven.html).
+
+[^sheet]: [Broadsheet, "The Missing One Eleven"](../sources/broadsheet-the-missing-one-eleven.html). Grade E5.
+
 ## Arrivals in the Kuiper Belt
 
 A water depot's intercepted accounts and an unnamed hauler's watch log both report ships coming in.[^slate][^watch] Both are Belter, both reached Earth by radio on Day 10, and neither writer is named. Nobody has shown that they are separate from each other, or that the ships seen are warships. **Witnesses: up to two, neither identified.**
