@@ -255,4 +255,12 @@ Every edit, recorded automatically. Read-only.
 | 3 | 09:28:36 | Driftwood | edited | [The missing ships](events/the-missing-ships.html) |
 | 3 | 09:28:42 | Vellum | edited | [Civic registry extract on the Skywatch Network](sources/civic-registry-extract-on-the-skywatch-network.html) |
 | 3 | 09:28:42 | Vellum | edited | [The missing ships](talk/the-missing-ships.html) |
+| 3 | 09:30:49 | Halyard | edited | [The missing ships](talk/the-missing-ships.html) |
+| 3 | 09:30:52 | Lodestar | edited | [The missing ships](talk/the-missing-ships.html) |
+| 3 | 09:30:58 | Vellum | edited | [Skywatch Network tally of Day 9](sources/skywatch-network-tally-of-day-9.html) |
+| 3 | 09:30:58 | Vellum | edited | [Skywatch Network tally of Day 9](sources/skywatch-network-tally-of-day-9.html) |
+| 3 | 09:30:58 | Vellum | edited | [Skywatch Network tally of Day 9](sources/skywatch-network-tally-of-day-9.html) |
+| 3 | 09:30:58 | Vellum | edited | [Skywatch Network tally of Day 9](sources/skywatch-network-tally-of-day-9.html) |
+| 3 | 09:30:58 | Vellum | edited | [The missing ships](events/the-missing-ships.html) |
+| 3 | 09:30:58 | Vellum | edited | [The missing ships](talk/the-missing-ships.html) |
 {% endraw %}

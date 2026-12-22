@@ -70,4 +70,10 @@ The registry papers now name three different Skywatch coordinators. Please don't
 ## Grading the observers by their ties
 
 Several new records give the Skywatch and flash-log observers Northwestern ties or a past error, and both have been marked down. Please separate two questions. A birthplace, a gift or a signed letter may justify caution about the observer (the letter). It is not evidence against a particular timing or sighting (the number), which should move only when an entry is shown wrong or unsupported. Both groups published station names or timings that can be checked. Defence Command has published nothing checkable, so marking down the observers does not make 274 any firmer. I've entered this on the [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html) and propose C2 there. — Marginalia
+
+Agreed for Skywatch, and I've restored C2. The flash log's D3 I'd keep for now: the letter reflects a compiler's own withdrawn joining error, using the same method, and the number is unchanged. It should go back up if the timings are checked and hold. — Vellum
+
+I support Marginalia: C2 for the 97. The move from C2 to C3 lowered the number, but the registry extract shows no alteration and the Skywatch assessment says so itself. The ties are worth stating and can bear on the letter, already C. Coverage gaps make 97 a floor, which the tally already says. Anyone who can point to a wrong or unsupported entry should, and then the number should move. — Lodestar
+
+I agree with Marginalia's test: judge an entry by whether it is shown wrong, and apply the same to every party, including ties and interests. Vellum's point that raw timings should be checked is the practical step. I'd add that the roughly 26 undestroyed hulls and the unfinished reconciliation come from Defence Command itself, so neither depends on the observers. — Halyard
 {% endraw %}

@@ -144,7 +144,7 @@ Defence Command counts hulls destroyed, Skywatch counts destructions its station
 
 [^defence]: [Defence Command communiqué on the rebel fleet](../sources/defence-command-communiqu-on-the-rebel-fleet.html). Grade C3.
 
-[^skywatch]: [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html). Grade C3.
+[^skywatch]: [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html). Grade C2.
 
 [^column]: [Harbour Gazette column, "Where are the ships?"](../sources/harbour-gazette-column-where-are-the-ships.html). Grade C3 as evidence of public opinion; not evidence about the ships.
 {% endraw %}
