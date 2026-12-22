@@ -9,11 +9,11 @@ kind: "Event"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE.*
+*Last updated Day 12, 1 AE.*
 
 </div>
 
-**The missing ships** is the popular name for the question of how many Cascadian ships survived [The Exile](the-exile.html), arising from the gap between what [Defence Command](../sources/defence-command-communiqu-on-the-rebel-fleet.html) reports destroyed and what outside observers can confirm. It is a common subject of conversation in the Union.[^column] By Defence Command's own figures about 26 hulls were not destroyed.[^defence] No source cited here establishes how many more, if any, survived, or that a fleet has been concealed. Defence Command calls the idea of a hidden fleet a conspiracy theory.[^briefing]
+**The missing ships** is the popular name for the question of how many Cascadian ships survived [The Exile](the-exile.html), arising from the gap between what [Defence Command](../sources/defence-command-communiqu-on-the-rebel-fleet.html) reports destroyed and what outside observers can confirm. It is a common subject of conversation in the Union.[^column] By Defence Command's Day 4 figures about 26 hulls were not destroyed;[^defence] a Day 12 Bulletin raises the number destroyed to 291 and says no ships are missing, without showing how.[^bulletin291] No source cited here establishes how many more, if any, survived, or that a fleet has been concealed. Defence Command calls the idea of a hidden fleet a conspiracy theory.[^briefing]
 
 ## The "Missing One Eleven"
 
@@ -33,7 +33,33 @@ The Order does not settle the count. It does not say that any earlier observatio
 
 [^column11]: [Harbour Gazette column of Day 11, as licensed](../sources/harbour-gazette-column-of-day-11-as-licensed.html). Grade C3.
 
+## Since the records were closed
+
+On Day 12 the [Council Order closing the public records](../sources/council-order-closing-the-public-records.html) ended redaction and suspended public access to the Union's records, including the archives of Defence Command, so no citizen can now lawfully check the official count against them. Official figures are released only in Public Information Bulletins. The order does not forbid citizens to speak of what they have themselves seen.[^records]
+
+The same day a Bulletin announced that reconciliation was complete, with **291** rebel hulls destroyed, the remainder derelicts and decoys, and "no missing ships".[^bulletin291] It gives no breakdown. It is the newest official figure, not a confirmed one: 17 more than the 274 of Day 4, announced two days after Command said reconciliation continued.
+
+A pirate press has printed what it calls Defence Command's interim reconciliation: of 274 claims, 139 upheld, 46 struck as double claims and 89 unresolved.[^leak] It cannot be authenticated, differs from the earlier claims return, and may have been made to discredit the official figure. If genuine it would mean the 274 includes double counts; it would not show how many ships survived. Nor does it fit easily with the Bulletin's later figure of 291: the sheet reports claims being struck or left open, while the Bulletin raises the total and publishes no working.[^leak][^bulletin]
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order.
+
+[^leak]: [Leaked interim reconciliation of claims, Day 11](../sources/leaked-interim-reconciliation-of-claims-day-11.html). Grade D3; pirate source.
+
+A citizen's own notebook records 31 outbound flashes on Day 2 from one rooftop. Its writer says they cannot tell how many ships got away.[^rooftop]
+
+[^bulletin291]: [Public Information Bulletin on the rebel fleet, Day 12](../sources/public-information-bulletin-on-the-rebel-fleet-day-12.html). Grade C4.
+
+[^rooftop]: [Notebook of a rooftop observer, Days 2 to 12](../sources/notebook-of-a-rooftop-observer-days-2-to-12.html). Grade D3: one observer, no second station.
+
+## Warnings about suppliers
+
+On Day 12 the Office of Public Information called the Skywatch boards and the flash-log compilers unreliable and said they spread bad information. It offered no records.[^opiwarn] What counts for and against each, including errors and sympathies on record, is set out in [Contested suppliers of information](contested-suppliers-of-information.html). Read figures from those two sources below with that in mind.
+
+[^opiwarn]: [Public Information Bulletin on unlicensed sources, Day 12](../sources/public-information-bulletin-on-unlicensed-sources-day-12.html). Grade C3: an interested party.
+
 ## The figures
+
+The table gives the figures as they stood on Day 10.
 
 | | Ships | Source |
 |---|---|---|
@@ -90,6 +116,10 @@ No source cited here establishes a concealed fleet. The count of 274 remains a s
 - **The press:** the *Harbour Gazette* has previously withdrawn a stall rumour its column repeated as fact.[^corr]
 
 These are reasons to check the work. None shows that a particular observation is false, and the published timings remain open to checking.
+
+On Day 12 the Office of Public Information named [Anselm Roe and the Drive Flash Circle](../media/anselm-roe-and-the-drive-flash-circle.html) and [Cairn Relay](../media/cairn-relay.html) as distributors of disinformation.[^bulletin] It released no evidence about the Day 10 log.
+
+[^bulletin]: [Public Information Bulletin on unreliable channels, Day 12](../sources/public-information-bulletin-on-unreliable-channels-day-12.html). Grade C3.
 
 [^column]: [Harbour Gazette column, "Where are the ships?"](../sources/harbour-gazette-column-where-are-the-ships.html). Grade C3 as evidence of public opinion; not evidence about the ships.
 [^defence]: [Defence Command communiqué on the rebel fleet](../sources/defence-command-communiqu-on-the-rebel-fleet.html). Grade C3.

@@ -9,7 +9,7 @@ kind: "Event"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE.*
+*Last updated Day 12, 1 AE.*
 
 </div>
 
@@ -32,6 +32,20 @@ The *Harbour Gazette* told readers that its column on the ships would not appear
 - **A redaction shows that something was removed,** not what it said. It should not be filled in by guesswork.
 - **An admission against the authorities' interest** that does get through deserves attention, for the same reason as before.
 - **An official statement is not promoted** because its challengers can no longer answer. Its grade rests on what it shows.
+
+## Day 12: the records are closed
+
+The [Council Order closing the public records](../sources/council-order-closing-the-public-records.html) withdraws redaction and suspends all public access to records. The Office of Public Information now issues what it chooses in *Public Information Bulletins*, which licensed gazettes must print without comment.[^closing] One reader reports finding a civic library's reference room shuttered that morning.[^reader]
+
+- **A Bulletin** is good evidence of what the authorities wish to be known. What it leaves out shows nothing, and there are no longer marks where matter was removed.
+- **Pirate matter** escapes the Office, not the need for checking. Being forbidden does not make it true.
+- **Individual research** is what a citizen saw, measured or was told. The new order does not forbid speaking of one's own observations.[^closing] Ask who looked, from where, and what they could not see.
+- **Older citations** still point to the copies on this wiki, but readers may no longer be able to compare them with the originals.
+
+The Day 11 order defines a licensed network by the Office's power of redaction.[^order] The Day 12 order withdraws the "redaction provisions" but still refers to licensed networks.[^closing] Exactly what now makes a network licensed is not stated.
+
+[^closing]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order.
+[^reader]: [A library reader's own notes on the closure, Day 12](../sources/a-library-reader-s-own-notes-on-the-closure-day-12.html). Grade C3.
 
 ## Sources from before the Order
 

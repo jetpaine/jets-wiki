@@ -65,7 +65,13 @@ A civil berth register closed the night before lists 212 of 341 Northwestern nav
 
 ## The Council and the Charter
 
-The Charter reserves war to the [Plenary Count](../politics/plenary-count.html). It lets the [Concord Council](../politics/concord-council.html) act in defence where danger is too near to wait, but requires it to lay the act and its grounds before the [Assembly of Delegates](../politics/assembly-of-delegates.html) no later than the tenth day, counting the day of the act as the first: Day 10.[^charter] The Assembly's order paper for that day lists the item and notes that no paper had arrived when it was printed.[^order] One delegate, a mover of the call for the intelligence, writes that a two-page paper arrived that afternoon, that its intelligence annex did not reach the floor, and that no question has been put to the Count.[^okonjo] The Council's spokesman says the act and grounds were laid in time, and that the annex will go to a closed session once the Assembly agrees to one.[^spokesman] Whether that paper satisfies Article 11 is open. A licensed report of Day 11 says the Assembly has agreed to a closed session, at a time not yet fixed.[^sitting] At the first hour of that day the Council also closed all channels of information not subject to redaction: see [The Information Order](../politics/the-information-order.html).[^infoorder]
+The Charter reserves war to the [Plenary Count](../politics/plenary-count.html). It lets the [Concord Council](../politics/concord-council.html) act in defence where danger is too near to wait, but requires it to lay the act and its grounds before the [Assembly of Delegates](../politics/assembly-of-delegates.html) no later than the tenth day, counting the day of the act as the first: Day 10.[^charter] The Assembly's order paper for that day lists the item and notes that no paper had arrived when it was printed.[^order] One delegate, a mover of the call for the intelligence, writes that a two-page paper arrived that afternoon, that its intelligence annex did not reach the floor, and that no question has been put to the Count.[^okonjo] The Council's spokesman says the act and grounds were laid in time, and that the annex will go to a closed session once the Assembly agrees to one.[^spokesman] Whether that paper satisfies Article 11 is open. A licensed report of Day 11 says the Assembly has agreed to a closed session, at a time not yet fixed.[^sitting] A Public Information Bulletin of Day 12 says it has been held and the annex received, and that the question will go to the Count "in due course";[^bulletin] an unsigned pirate sheet (E4) claims delegates saw only a summary.[^sheet] The same day the Council suspended public access to the Union's records.[^records]
+
+[^bulletin]: [Public Information Bulletin on the Assembly's closed session, Day 12](../sources/public-information-bulletin-on-the-assembly-s-closed-session-day-12.html). Grade C3.
+
+[^sheet]: [Unsigned sheet on the closed session, Day 12](../sources/unsigned-sheet-on-the-closed-session-day-12.html). Grade E4.
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order. At the first hour of that day the Council also closed all channels of information not subject to redaction: see [The Information Order](../politics/the-information-order.html).[^infoorder]
 
 [^sitting]: [Gazette report of the Assembly's sitting, Day 11](../sources/gazette-report-of-the-assembly-s-sitting-day-11.html). Grade C3; printed with redactions.
 
@@ -106,6 +112,10 @@ Cascadian ships left Earth during the attack. Ships of that time jump about one 
 The Cascadian fleet's reported destination, the [Kuiper Belt](../territories/kuiper-belt.html), is [Belter](../factions/belters.html) space. No Belter government's view of the war is on record here. An association of ice haulers, the Outer Haulers' Combine, told its member crews on Day 8 to sell arriving ships air and water at the posted rate, to carry nothing for them, and that "this is not our war".[^haulers] That is one association's instruction to its own crews, not the view of all Belters. A notice attributed to Defence Command, known only from a rebroadcast, warns outer stations that any which supplies or shelters rebel ships "will be held to have joined them".[^dcnotice]
 
 Cairn Relay carried the message giving the four trillion figure,[^cairn] but its standing notice says that what it carries is "not ours" and is not checked.[^carriage] The broadcast should not be read as the station's own claim.
+
+On Day 12 the Office of Public Information called Cairn Relay, the Skywatch boards and the flash-log compilers unreliable, without offering records.[^opiwarn] See [Contested suppliers of information](contested-suppliers-of-information.html).
+
+[^opiwarn]: [Public Information Bulletin on unlicensed sources, Day 12](../sources/public-information-bulletin-on-unlicensed-sources-day-12.html). Grade C3: an interested party.
 
 ## At home
 

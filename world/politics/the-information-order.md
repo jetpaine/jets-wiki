@@ -9,7 +9,7 @@ kind: "Event"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE. Since the Order, new material reaches this wiki only through licensed networks, subject to redaction.*
+*Last updated Day 12, 1 AE. Redaction was withdrawn on Day 12; see below.*
 
 </div>
 
@@ -30,6 +30,12 @@ The Order says it is made under the Council's power to act in defence "where dan
 ## In the Assembly
 
 A licensed report says the Assembly agreed on Day 11 to a closed session on the Northwestern grounds, at a time not yet fixed. A delegate rose on the Order; what was said, and what followed before adjournment, is redacted.[^sitting]
+
+## Day 12: redaction replaced
+
+The [Council Order closing the public records](../sources/council-order-closing-the-public-records.html) withdrew the redaction provisions and suspended public access to the Union's records instead.[^records] It does not withdraw the rest of this Order.[^records]
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order.
 
 ## See also
 

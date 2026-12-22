@@ -9,7 +9,7 @@ kind: "Institution"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE.*
+*Last updated Day 12, 1 AE.*
 
 </div>
 
@@ -42,6 +42,12 @@ A statement broadcast from the fleet in the Moot's name on Day 7 disputes the Co
 At the first hour of Day 11 the Council closed every channel of information not subject to redaction by its Office of Public Information, as a measure against "sedition".[^infoorder] It cites its emergency power of defence; whether that power extends so far is open. See [The Information Order](the-information-order.html).
 
 [^infoorder]: [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html). Grade A1 as a record of the order.
+
+## Closing the records
+
+On Day 12 the Council withdrew redaction, saying its marks had "given offence", and suspended all public access to the Union's records, including its own archives. The Office of Public Information now releases what it chooses in Public Information Bulletins.[^records] Citizens may still speak of what they have themselves seen.[^records] The order sets no end date beyond "the duration of the danger" and no test for what the Bulletins contain.[^records]
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order.
 
 ## Timing of the proclamation
 

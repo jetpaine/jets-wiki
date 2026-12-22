@@ -13,6 +13,7 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 
 - **[The Exile](events/the-exile.html)**: the Northwestern Action against Cascadia, the Cascadian retaliation, and the expulsion of the Cascadian government from Earth.
 - [The missing ships](events/the-missing-ships.html)
+- [Contested suppliers of information](events/contested-suppliers-of-information.html): what counts against and for them
 - [The one-eleveners](events/the-one-eleveners.html): the "Missing 111" belief
 - [The Information Order](events/the-information-order.html): what it closes, the law and the reactions
 - [Wartime precedents for the Information Order](events/wartime-precedents-for-the-information-order.html)
@@ -32,12 +33,15 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 - [The General Enumeration](history/the-general-enumeration.html)
 - [The Union standard measures](history/the-union-standard-measures.html)
 - [The Record House fire](history/the-record-house-fire.html)
+- [Northwestern candidacies before the war](history/northwestern-candidacies-before-the-war.html): what the figures show
 
 - [The Circuit Assize](institutions/the-circuit-assize.html): travelling courts
 
 - [The law of common air and water](institutions/the-law-of-common-air-and-water.html)
 
 - [Office by lot](institutions/office-by-lot.html): tellers and justices drawn by name
+
+- [The Moot's standing in Union law](history/the-moot-s-standing-in-union-law.html): the years before the war
 
 ## For editors
 

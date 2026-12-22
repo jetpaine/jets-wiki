@@ -9,7 +9,7 @@ kind: "Institution"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE.*
+*Last updated Day 12, 1 AE.*
 
 </div>
 
@@ -34,6 +34,20 @@ The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of t
 A licensed report says the Assembly agreed to a closed session on the Council's grounds, at a time to be fixed. A delegate rose on [The Information Order](the-information-order.html); the remarks and what followed are redacted.[^sitting]
 
 [^sitting]: [Gazette report of the Assembly's sitting, Day 11](../sources/gazette-report-of-the-assembly-s-sitting-day-11.html). Grade C3.
+
+## Day 12: the closed session
+
+A Public Information Bulletin says the Assembly met in closed session, received the annex, had its questions answered, and that the question will go to the Count "in due course".[^bulletin] An unsigned pirate sheet claims delegates were given only a summary of the annex and were refused its names and sources.[^sheet] An editor watching from outside saw the doors shut for a little under an hour, which shows nothing about what was read inside.[^square] No record of the session is open.
+
+The [Council Order closing the public records](../sources/council-order-closing-the-public-records.html) suspends *public* access to records.[^records] It does not mention the Assembly's power under Article 7 to call for any paper the Council holds.[^records][^charter] How the Council will treat that power under the order is not yet known.
+
+[^bulletin]: [Public Information Bulletin on the Assembly's closed session, Day 12](../sources/public-information-bulletin-on-the-assembly-s-closed-session-day-12.html). Grade C3.
+
+[^sheet]: [Unsigned sheet on the closed session, Day 12](../sources/unsigned-sheet-on-the-closed-session-day-12.html). Grade E4.
+
+[^square]: [Corvid's notes outside the Assembly Hall, Day 12](../sources/corvid-s-notes-outside-the-assembly-hall-day-12.html). Grade C3.
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order.
 
 ## Questions about the ships
 

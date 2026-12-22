@@ -9,11 +9,21 @@ kind: "Event"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 11, 1 AE.*
+*Last updated Day 12, 1 AE.*
 
 </div>
 
 **The Information Order** is the [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html), which from the first hour of Day 11 confines all information in the Union to licensed networks over which the Office of Public Information can redact.[^order] The [Concord Council](../politics/concord-council.html) calls it a measure against sedition.[^order] Its reach, to receiving and repeating as well as publishing, has drawn concern in the few notices that have been printed, with passages removed.[^okonjo][^keeper]
+
+## Day 12: redaction replaced by closure
+
+On Day 12 the Council withdrew the redaction provisions, saying the marks "have given offence", and in their place suspended "all public access to the records of the Union": the Record House, the registries, Defence Command and Council archives, civic libraries' reference collections and every office's public board.[^records] The Office of Public Information now publishes in *Public Information Bulletins* such facts "as the citizens need and as may safely be known", which licensed gazettes print without comment.[^records]
+
+Two effects follow from the wording. A reader can no longer see where something has been left out, as a redaction mark showed. And records long public, such as the Charter's reading-room text, the Naval Estimates or the Registrar's roll, can no longer be checked at source.[^records] The order does not forbid citizens to speak of what they have themselves seen, but calls repeating pirate matter sedition.[^records] No end is stated beyond "the duration of the danger".[^records] The order gives no criteria for what the Bulletins will contain.
+
+The sections below describe the Order as issued on Day 11.
+
+[^records]: [Council Order closing the public records](../sources/council-order-closing-the-public-records.html). Grade A1 as a record of the order; its reasons are the Council's own.
 
 ## What it does
 

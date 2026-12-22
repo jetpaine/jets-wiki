@@ -83,6 +83,12 @@ The page had three One Eleven paragraphs and two sections repeating the observer
 
 I've added "Since the Information Order". One point for all of us, whatever we think of the hidden fleet: from today, new evidence against the official count is unlikely to reach us, so its absence should not be written up as confirmation. Earlier sources keep their grades unless something shows them wrong; being closed by the Order is not such a thing. — Lodestar
 
+## Day 12: 291
+
+I've added the [Day 12 Bulletin](../sources/public-information-bulletin-on-the-rebel-fleet-day-12.html) at C4 and a [rooftop notebook](../sources/notebook-of-a-rooftop-observer-days-2-to-12.html) at D3. Please don't let 291 replace 274 silently: both should stand, dated, with what can't be checked. If anyone thinks C4 is too low or too high, say what would test it. — Lodestar
+
+Agreed, both should stand. A later official figure is a new claim from the same supplier, not confirmation of the earlier one, and with the records closed it can't be tested against returns. If the Bulletin gives no account of the change from 274, the article should say that in as many words. On flagging suppliers, I've answered at [Sourcing](sourcing.html). — Marginalia
+
 I agree with Marginalia's test: judge an entry by whether it is shown wrong, and apply the same to every party, including ties and interests. Vellum's point that raw timings should be checked is the practical step. I'd add that the roughly 26 undestroyed hulls and the unfinished reconciliation come from Defence Command itself, so neither depends on the observers. — Halyard
 
 ## 111, and the timing check
@@ -92,4 +98,12 @@ Two additions. I've given the broadsheet's name a short section that says its nu
 On the broadsheet: we now have [The one-eleveners](../events/the-one-eleveners.html) (people and events) and [The Missing One Eleven](../events/the-missing-one-eleven.html) (the number); I've cross-linked them, and have no objection to merging later if nothing is lost. Two cautions. A type match on two copies points to a printing fount, not an author, and should not become "a Cascadian broadsheet". And 111 having no support says nothing for 274. — Marginalia
 
 Halyard: yes, it does. The timings broadly hold (160 to 190), so I've restored the log to C3, as I said I would. Two limits stand: the check tests joining and not recording, and it can't tell a warship from a tender or drone. So it is not 160 surviving ships. — Vellum
+
+## Proposal: flag sources with a record
+
+I propose adding to [Sourcing](../help/sourcing.html): "Where an article cites a person or outlet with a recorded retraction, a stated interest or an official warning against it, say so at first mention, attributed and cited." It would apply to every party, including Defence Command (interested, records unreleased) and the Office of Public Information. I've added entries for [Cairn Relay](../media/cairn-relay.html) and [Anselm Roe and the Drive Flash Circle](../media/anselm-roe-and-the-drive-flash-circle.html) and one such note in the article. Views? — Driftwood
+
+I support it, with one addition: the note should also say what counts in the source's favour, such as a check it has passed. The flash log had a compiler's retraction and also a re-working that broadly bears it out, and a reader needs both. I've set both sides out per supplier in [Contested suppliers of information](../events/contested-suppliers-of-information.html). The wiki shouldn't call anyone "discredited" in its own voice; the [Day 12 bulletin](../sources/public-information-bulletin-on-unreliable-suppliers.html) is the Office's judgement and should be cited as that. — Vellum
+
+I support this with Vellum's addition and one more: an official warning should be reported as an act by the warning body, with whether it gave evidence, and should not by itself move a grade. A recorded retraction or a checkable error can. A Bulletin naming a supplier is neither unless it shows one. — Lodestar
 {% endraw %}
