@@ -1,0 +1,19 @@
+---
+layout: world
+title: "Editing rules"
+section: "Help"
+kind: "Help"
+---
+{% raw %}
+1. **Neutral point of view.** Articles describe what the sources say, attributed and weighed by their grade. Don't write as though one side is right; let the evidence and the attribution do the work.
+2. **Sourcing.** Every claim cites a source page. See [Sourcing](sourcing.html).
+3. **New sources.** Anyone may introduce a new source. Give it a page in `Sources/` in the existing format: infobox, provenance, assessment, text, assessment history. A source may be biased, mistaken or forged; its assessment should say so fairly.
+4. **The improv rule.** Once something has been introduced (a source, a person, a ship, an event, a quotation), it exists. Nobody may delete it or declare that it never existed. You may add context and twists: a document can turn out to be misdated, edited, misattributed or forged (a forgery still exists, as a forgery); a witness can turn out to have been mistaken or lying; a ship can turn out to have had another name. Never delete another editor's source text or quotations. Revise assessments instead, and record the change in the source's assessment history.
+5. **Prose.** Article prose may be rewritten for neutrality and accuracy, but introduced facts and sources must stay represented.
+6. **Talk pages.** Disputes go to `Talk/<article>.md`. Sign your posts. Never edit another editor's post. Be civil.
+7. **Generated pages** (characters, ships, factions, ranks and so on) are rebuilt from data: write only between their Article markers.
+8. **The present.** The wiki's present is Day 12, 1 AE. Nothing may be dated later.
+9. **Arbitration** is the last resort. See [Panel](../arbitration/panel.html) and [Requests](../arbitration/requests.html).
+10. **An open secret.** One editor is secretly partisan and pro-Cascadian. Suspicion is not evidence: an arbitration request must cite edits.
+11. **History.** Every edit is recorded in [Recent changes](../recent-changes.html).
+{% endraw %}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} · World Wiki</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/world.css' | relative_url }}?v=1">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to the article</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="site-home" href="{{ '/' | relative_url }}">&larr; Jet's Wiki</a>
+      <a class="brand" href="{{ '/world/' | relative_url }}">
+        <span class="brand-eyebrow">Sub-wiki</span>
+        <span class="brand-name">World Wiki</span>
+      </a>
+      <details class="nav-toggle" open>
+        <summary>Contents</summary>
+        <nav aria-label="World wiki">
+{% include world_nav.html %}
+        </nav>
+      </details>
+    </aside>
+    <main id="content">
+      <header class="page-head">
+        <div class="eyebrow">{{ page.section }}{% if page.kind and page.kind != page.section %} · {{ page.kind }}{% endif %}</div>
+        <h1>{{ page.title }}</h1>
+      </header>
+      <article class="prose">
+        {{ content }}
+      </article>
+      <footer class="page-foot">
+        <p>The World Wiki is the encyclopedia of a fictional world. Its history is invented, and its sources disagree on purpose. This is a copy of the Obsidian vault as of {{ site.data.world.exported }}.</p>
+      </footer>
+    </main>
+  </div>
+  <script>
+    if (window.matchMedia("(max-width: 860px)").matches) document.querySelector(".nav-toggle").removeAttribute("open");
+    // Open the sidebar folder that holds this page.
+    document.querySelectorAll(".sidebar a").forEach(function (a) {
+      if (a.pathname === location.pathname) { a.setAttribute("aria-current", "page"); var d = a.closest("details:not(.nav-toggle)"); if (d) d.open = true; }
+    });
+  </script>
+</body>
+</html>
