@@ -17,9 +17,18 @@ In the last three Counts closing by 1 BE, the Registrar disallowed 41 of 64 cand
 
 [^roll]: [Plenary Registrar's roll of disallowed candidacies](../sources/plenary-registrar-s-roll-of-disallowed-candidacies.html). Grade B2.
 
+A statement broadcast in the Moot's name on Day 7 says its people were "struck" from the Count "for a late hour, a wanting signature, an oath we would not swear against our gods", and that this is why the Moot was made.[^moot] The grounds it names resemble some on the roll. That does not show the grounds were applied unfairly, and the statement is one party's own case, received in joined fragments.[^roll][^moot]
+
+[^moot]: [Statement of the Moot from the fleet, Day 7](../sources/statement-of-the-moot-from-the-fleet-day-7.html). Grade C3.
+
 ## The Northwest
 
-The thinly populated Northwest carried little weight in a single count of all citizens.[^charter] *Figures for the region's share of the Count are needed.*
+The thinly populated Northwest carried little weight in a single count of all citizens. The Northwestern districts held about 0.9 in every hundred persons enumerated in 11 BE (margin 0.1).[^tables] This counts residents, not enrolled voters.
 
-[^charter]: [Charter of the Union, articles on the Count and the Council](../sources/charter-of-the-union-articles-on-the-count-and-the-council.html), Articles 2, 7 and 11. Grade A2. The Charter gives the rule of equal voices; the Northwest's small share follows from its thin population, for which a census source is still needed.
+In 6 BE a petition from the Northwest asked that regions be counted apart on matters of their own land and water. The Count rejected it, 89 in every hundred against and 11 for.[^petition] The share for was well above the Northwest's share of the population, which suggests some support from elsewhere, though the return does not show who voted which way.[^petition][^tables]
+
+[^tables]: [Enumeration district tables of 11 BE](../sources/enumeration-district-tables-of-11-be.html). Grade B2.
+[^petition]: [Tellers' return on the Northwestern petition, 6 BE](../sources/tellers-return-on-the-northwestern-petition-6-be.html). Grade A2.
+
+[^charter]: [Charter of the Union, articles on the Count and the Council](../sources/charter-of-the-union-articles-on-the-count-and-the-council.html), Articles 2, 7 and 11. Grade A2.
 {% endraw %}

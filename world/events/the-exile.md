@@ -15,7 +15,7 @@ kind: "Event"
 | **Place** | Cascadia, the Pacific Northwest of [Earth](../territories/earth.html) |
 | **Belligerents** | [Union of Elysia](../factions/elysian.html) · [Cascadia](../factions/cascadian.html) |
 | **Result** | Cascadia's government and fleet driven from Earth to the [Kuiper Belt](../territories/kuiper-belt.html); Cascadian nuclear retaliation |
-| **Dead** | Unknown; no official figure. An unverified figure of about 4 trillion is widely cited; the Concord Council calls it enemy propaganda. See [The four trillion figure](the-four-trillion-figure.html) |
+| **Dead** | Unknown; no official figure. The Concord Council states that the circulating figure, from one unsigned broadcast with no method, is enemy propaganda. See [The four trillion figure](the-four-trillion-figure.html) |
 | **Cascadian ships** | Disputed: see [The missing ships](the-missing-ships.html) |
 | **Also called** | The Northwestern Action (official) |
 
@@ -41,7 +41,15 @@ The Council's name for the attack is *the Northwestern Action*,[^proclamation] w
 
 Cascadia occupied the Pacific Northwest: the lands once called Oregon and Washington and the south-west of the former Canada. It was part of the Union. Its government, the Moot at Vesthaven, began as a parallel government founded by former officers of the Union's armed forces who kept the "Old Ways", and was popular in the region. Under the Union's absolute democracy, every citizen's vote counts once in a single Plenary Count, in which the thinly populated Northwest carried little weight.
 
-The Plenary Registrar's public roll shows that in the last three Counts closing by 1 BE, 41 of 64 candidacies from the Northwestern lists were disallowed, against 139 of 2,310 from all other lists, on grounds such as late filing, defective sponsorship and unproved residence.[^roll] The roll records procedural grounds only and does not show why the rates differ.
+The Plenary Registrar's public roll shows that in the last three Counts closing by 1 BE, 41 of 64 candidacies from the Northwestern lists were disallowed, against 139 of 2,310 from all other lists, on grounds such as late filing, defective sponsorship and unproved residence.[^roll] The roll records procedural grounds only and does not show why the rates differ. A statement issued from the fleet in the Moot's name says its people "stood for the Count and were struck from it" and founded the Moot "so that someone would answer to the Northwest".[^moot] That is Cascadia's own case, made after the fighting.
+
+[^moot]: [Statement of the Moot from the fleet, Day 7](../sources/statement-of-the-moot-from-the-fleet-day-7.html). Grade C3.
+
+The Northwestern districts held about 0.9 in every hundred persons enumerated in 11 BE.[^tables] In 6 BE the Count rejected a Northwestern petition to let regions be counted apart on their own land and water, by 89 in every hundred to 11.[^petition]
+
+[^tables]: [Enumeration district tables of 11 BE](../sources/enumeration-district-tables-of-11-be.html). Grade B2.
+
+[^petition]: [Tellers' return on the Northwestern petition, 6 BE](../sources/tellers-return-on-the-northwestern-petition-6-be.html). Grade A2.
 
 *The wider history of Cascadia and of its relations with the Union is not yet covered on this wiki.*
 
@@ -50,6 +58,10 @@ The Plenary Registrar's public roll shows that in the last three Counts closing 
 ## The attack
 
 The Council's proclamation of Day 1 announced that Union forces had acted "to forestall an attack on our cities that was hours, not days, away", and that the action was "defensive, limited and necessary".[^proclamation] It gave no details of the attack it said it had forestalled.
+
+A civil berth register closed the night before lists 212 of 341 Northwestern naval hulls alongside with drives cold and 47 in yard hands; the other 82 were under way or had no filing.[^berth] This neither proves nor disproves the threat the Council described. See [Military operations of the Exile](military-operations-of-the-exile.html).
+
+[^berth]: [Orbital Traffic Office berth register, eve of Day 1](../sources/orbital-traffic-office-berth-register-eve-of-day-1.html). Grade B2.
 
 ## The Council and the Charter
 
@@ -67,7 +79,13 @@ The Charter reserves war to the [Plenary Count](../politics/plenary-count.html).
 
 ## The death toll
 
-There is no official figure. The number in general circulation, about four trillion dead, appears first in a broadcast carried by [Cairn Relay](../sources/cairn-relay-broadcast-of-day-6.html), a [Belter](../factions/belters.html) station, which gives no method.[^cairn] On Day 8 the Council called the figure "enemy propaganda, spread to break the spirit of a people who have not been broken", and said that a true count would be published "when it can be made".[^release] The station's keepers have since posted a log extract saying the message reached them from a sunward direction with no sender's mark, and that they did not write it.[^log] See [The four trillion figure](the-four-trillion-figure.html).
+There is no official figure. The number in general circulation, about four trillion dead, appears first in a broadcast carried by [Cairn Relay](../sources/cairn-relay-broadcast-of-day-6.html), a [Belter](../factions/belters.html) station, which gives no method.[^cairn] On Day 8 the Council called the figure "enemy propaganda, spread to break the spirit of a people who have not been broken", and said that a true count would be published "when it can be made".[^release] On Day 10 its Office of Public Information added that the figure names no author, city, register or method, and called it propaganda; the absence of author and method can be checked against the broadcast itself.[^opi][^cairn] No source on this wiki supports the number independently.
+
+[^opi]: [Office of Public Information note on the Cairn figure](../sources/office-of-public-information-note-on-the-cairn-figure.html). Grade B3.
+
+The station's keepers have since posted a log extract saying the message reached them from a sunward direction with no sender's mark, and that they did not write it.[^log] See [The four trillion figure](the-four-trillion-figure.html). A Record House enumerator writes that no count could have existed by Day 6: "Whatever 'four thousand billion' is, it is not a count."[^quill]
+
+[^quill]: [Record House enumerator's note on the four trillion figure](../sources/record-house-enumerator-s-note-on-the-four-trillion-figure.html). Grade B2 on method.
 
 [^log]: [Cairn Relay traffic log extract for Day 6](../sources/cairn-relay-traffic-log-extract-for-day-6.html). Grade C3: the station's own selection, unchecked.
 

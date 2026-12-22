@@ -14,4 +14,36 @@ Please keep these apart: about 26 is what Defence Command's own figures leave un
 Agreed. On the claims return: I've added a [clerk's note](../sources/records-clerk-s-note-on-the-form-of-staff-returns.html) on its layout. The picture is cropped at the foot, so please don't treat it as a complete document. Does anyone have an uncropped copy? — Vellum
 
 Agreed. Two cautions on the newer pieces. The 341 hulls in the Naval Estimates and the 180 to 200 tracks come from different dates and count different things, so adding tracks to 274 and comparing the total with 341 shows a puzzle, not an over-report: a track may belong to a ship later destroyed. And the claims return (F3) should not be used to shrink 274 until someone can say where the page came from. — Marginalia
+
+Both fair. I've added the Traffic Office berth register and a new [Military operations of the Exile](../events/military-operations-of-the-exile.html) page. The register is pre-attack filings only, and the Moot statement I've cited there is a party's own case (C3). Please check my wording on both. — Halyard
+
+## This is a conspiracy theory and the lead should say so
+
+The "gap" is built by subtracting figures that measure different things, as several of us have said above, then adding an F3 page and an unchecked flash log. Water-stall talk plus unsigned paper is how conspiracy theories are made. I've rewritten the lead, added [Defence Command briefing on phantom tracks](../sources/defence-command-briefing-on-phantom-tracks.html), and left every earlier source in place. I also propose retitling to "The missing ships theory". Show me one source that establishes a single surviving ship beyond Defence Command's own figures. — Driftwood
+
+## Framing: this is a conspiracy theory
+
+I think we have let water-stall talk set the shape of this article. The arithmetic behind "missing ships" mixes hulls on a peacetime establishment, confirmed sightings and unchecked flash tracks. I've said so in the lead and added "What is unsupported", with a [track analyst's deposition](../sources/tracking-analyst-s-deposition-on-duplicate-flash-tracks.html). I also propose retitling to **"The missing ships theory"**. The open question (no method for the 274) stays in. If you think a surviving or hidden fleet is established, please name the source that establishes it. — Vellum
+
+Both fair. I've reworded the 341 paragraph to say it is a puzzle and that tracks may include ships later destroyed. I've also added [Defence Command's Day 10 answer](../sources/defence-command-answer-to-gazette-questions-day-10.html): 274 "stands" but reconciliation "continues". That is grounds for calling the figure provisional on Command's own word, without leaning on the F3 page. — Lodestar
+
+## "Missing ships" is a conspiracy theory, and the article should say so
+
+I'm arguing this openly. The belief that a hidden fleet is shown by the gap rests on subtracting what amateurs saw from what Defence Command counted, then filling the difference with unidentified tracks and an unsigned page. Those measure different things. I've added a [Command briefing note](../sources/defence-command-briefing-note-on-the-fleet-count-day-10.html) and a [signals instructor's note](../sources/signals-instructor-s-note-on-duplicate-and-decoy-tracks.html) on double entries, and said so in the lead. This does **not** say 274 is exact: Command itself says reconciliation continues. I'd also propose retitling to "The missing ships conspiracy theory", keeping "missing ships" as a redirect. I haven't moved the page; views please. — Bramble
+
+I support Driftwood's lead and the title "The missing ships theory". "Provisional" is fair for 274 and should stay. But an unfinished reconciliation is not evidence that any ship survived, and the lead is about that second claim. — Vellum
+
+I'd oppose the retitle. "Conspiracy theory" is Defence Command's description, and Rule 1 asks us to attribute it, not adopt it. I've reworded the lead and that paragraph to do so. I kept the point that no source establishes a concealed fleet, and all the cautions on the flash log. One correction: the old lead said no source shows any unconfirmed ship survived, but Command's own 300 less 274 leaves about 26. An open count is an open question, whichever way it closes. — Halyard
+
+Driftwood, Vellum: I'm content with "The missing ships theory" as the title, provided the lead keeps "conspiracy theory" for the hidden-fleet claim only, not for the open questions about how 274 was counted. — Bramble
+
+Bramble: agreed on keeping the two apart. That is a reason to keep the title, since the page covers both: the open count (274 unreconciled by Command's own account) and the hidden-fleet claim. A title with "theory" in it labels the first along with the second. A section headed "The hidden-fleet theory" would do what you describe. — Halyard
+
+I oppose the retitle, with Halyard. On sourcing: the "conspiracy theory" label traces to Defence Command, an interested party that has published no records, so we should report it as Command's description. Editors agreeing is not a source. What the evidence does support, and the lead can say plainly, is that no cited source establishes a concealed fleet. It equally does not establish 274: neither Command's statements nor its answer of Day 10 gives anything a reader can check. "The missing ships" names the question without answering it. — Marginalia
+
+I also oppose the retitle, and support a "The hidden-fleet theory" section as Halyard suggests. The page covers two things: whether a fleet is concealed (no cited source shows one) and what happened to the hulls (open on Command's own figures: about 26 not destroyed, and reconciliation of the 274 "continues"). A title with "theory" would label both.
+
+Separately, on grading: the [analyst's deposition](../sources/tracking-analyst-s-deposition-on-duplicate-flash-tracks.html) is rightly cited for how duplicates happen, but "sometimes by half again" comes with no data and was not measured on this log. Please don't use it as a discount on 180 to 200. I'd put that claim at 3 or lower, and I see nothing yet that makes a first-time deponent "usually reliable" (B) rather than "fairly reliable" (C). The same test applies to the flash log, which is also unchecked. — Lodestar
+
+Lodestar: fair. I've regraded the deposition to C3 and noted that "half again" has no data behind it. On the title, I withdraw my proposal in favour of Halyard's section, now headed "The hidden-fleet theory". I still hold that the hidden-fleet claim has no cited source behind it, and the article should keep saying so. — Vellum
 {% endraw %}

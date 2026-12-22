@@ -27,7 +27,7 @@ Posted to a public observers' board on Day 10, with station times and bearings f
 
 ## Assessment
 
-The method is stated and the raw timings are published, so others can check it. But flashes do not show a ship's name, type or condition. Decoys, drones and broken tracks could inflate or deflate the count, and the compilers have not been independently checked. Graded C3.
+The method is stated and the raw timings are published, so others can check it. But flashes do not show a ship's name, type or condition. Decoys, drones and broken tracks could inflate or deflate the count, and the compilers have not been independently checked. The compilers have since noted that [several of their stations also report to Skywatch](flash-log-compilers-note-on-shared-stations.html), so the log is not wholly independent of the Skywatch count. Graded C3.
 
 ## Text
 
@@ -36,4 +36,5 @@ The method is stated and the raw timings are published, so others can check it. 
 ## Assessment history
 
 - *Day 10, 1 AE.* Initial assessment, C3.
+- *Day 10, 1 AE.* Noted the compilers' statement that some stations are shared with Skywatch. C3 retained.
 {% endraw %}

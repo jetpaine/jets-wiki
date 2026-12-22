@@ -11,10 +11,12 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 
 - **[The Exile](events/the-exile.html)**: the Northwestern Action against Cascadia, the Cascadian retaliation, and the expulsion of the Cascadian government from Earth.
 - [The missing ships](events/the-missing-ships.html)
+- [Military operations of the Exile](events/military-operations-of-the-exile.html): what the forces did, and when
 - Union politics: [Concord Council](politics/concord-council.html) · [Assembly of Delegates](politics/assembly-of-delegates.html) · [Plenary Count](politics/plenary-count.html)
 - [Home front](events/home-front.html): households, work and towns
 - [Copies of the Exile documents](events/copies-of-the-exile-documents.html)
 - [The four trillion figure](events/the-four-trillion-figure.html): where the death toll number comes from
+- [How many witnesses?](events/how-many-witnesses-exile-sources.html): which sources are independent of each other
 
 ## History and institutions
 
@@ -22,6 +24,9 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 - [The Plenary Count: tellers and custom](history/the-plenary-count.html)
 - [The first Count and the Night of Lamps](history/the-first-count-and-the-night-of-lamps.html)
 - [The General Enumeration](history/the-general-enumeration.html)
+- [The Union standard measures](history/the-union-standard-measures.html)
+
+- [The Circuit Assize](institutions/the-circuit-assize.html): travelling courts
 
 ## For editors
 

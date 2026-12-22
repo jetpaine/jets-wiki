@@ -31,6 +31,16 @@ On Day 8 the Council called the figure enemy propaganda and said it "came from t
 
 The same release says that rebel nuclear weapons "did terrible harm".[^release] Because the Council has reason to play down the harm, this admission is strong evidence that the strikes happened and were serious. It says nothing that fixes their scale.
 
+A lecturer in public information argues that the message has the shape of propaganda: one vast round number with no place, method or name. The same note says wording cannot show whose it is or what the true toll was.[^lecture]
+
+[^lecture]: [Lecture note on the wording of the Day 6 message](../sources/lecture-note-on-the-wording-of-the-day-6-message.html). Grade C3: opinion on form.
+
+On Day 10 the Office of Public Information added that the figure was complete before any district could have finished counting.[^opi] A Record House enumerator, writing in a personal capacity, agrees that no one could have had district returns by Day 6, so the number "is not a count".[^quill] This is a stronger reason for doubt than the sender's identity. It does not show that the true toll is lower, or who composed the message.
+
+[^opi]: [Office of Public Information note on the Cairn figure](../sources/office-of-public-information-note-on-the-cairn-figure.html). Grade B3.
+
+[^quill]: [Record House enumerator's note on the four trillion figure](../sources/record-house-enumerator-s-note-on-the-four-trillion-figure.html). Grade B2 on method only.
+
 ## What each claim can bear
 
 | Claim | Best source | Weight |

@@ -24,6 +24,7 @@ The clerk Varga, whose memoir is dated 171 BE,[^varga] is not the historian Ilse
 ## See also
 
 - [The Plenary Count](the-plenary-count.html)
+- [Mother Tallow](mother-tallow.html)
 - [Water-stalls](water-stalls.html)
 
 [^tellers]: [Ilse Varga, A History of the Tellers](../sources/ilse-varga-a-history-of-the-tellers.html). Grade B2.
