@@ -65,7 +65,9 @@ A civil berth register closed the night before lists 212 of 341 Northwestern nav
 
 ## The Council and the Charter
 
-The Charter reserves war to the [Plenary Count](../politics/plenary-count.html). It lets the [Concord Council](../politics/concord-council.html) act in defence where danger is too near to wait, but requires it to lay the act and its grounds before the [Assembly of Delegates](../politics/assembly-of-delegates.html) no later than the tenth day, counting the day of the act as the first: Day 10.[^charter] The Assembly's order paper for that day lists the item and notes that no paper had arrived when it was printed.[^order] One delegate, a mover of the call for the intelligence, writes that a two-page paper arrived that afternoon, that its intelligence annex did not reach the floor, and that no question has been put to the Count.[^okonjo] Whether that paper satisfies Article 11 is open.
+The Charter reserves war to the [Plenary Count](../politics/plenary-count.html). It lets the [Concord Council](../politics/concord-council.html) act in defence where danger is too near to wait, but requires it to lay the act and its grounds before the [Assembly of Delegates](../politics/assembly-of-delegates.html) no later than the tenth day, counting the day of the act as the first: Day 10.[^charter] The Assembly's order paper for that day lists the item and notes that no paper had arrived when it was printed.[^order] One delegate, a mover of the call for the intelligence, writes that a two-page paper arrived that afternoon, that its intelligence annex did not reach the floor, and that no question has been put to the Count.[^okonjo] The Council's spokesman says the act and grounds were laid in time, and that the annex will go to a closed session once the Assembly agrees to one.[^spokesman] Whether that paper satisfies Article 11 is open.
+
+[^spokesman]: [Council spokesman's statement on the Assembly paper, Day 10](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html). Grade B3.
 
 [^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
 
@@ -75,7 +77,7 @@ The Charter reserves war to the [Plenary Count](../politics/plenary-count.html).
 
 ## Retaliation
 
-*No section yet. Cascadia's nuclear retaliation is reported in [the Council's release of Day 8](../sources/concord-council-press-release-on-casualty-figures.html), which does not say where the strikes fell or how many there were.*[^release]
+The firmest evidence that Cascadia struck the Union with nuclear weapons is the Council's own: its release of Day 8 says that "rebel nuclear weapons" struck "in the last hours of the Action" and did "terrible harm".[^release] A government has reason to play down harm to its own people, so the admission carries weight. The message carried by Cairn Relay says that "the cities of the Union have burned", but it is unattributed.[^cairn] No source cited on this wiki names a place struck, counts the strikes or shows who ordered them.
 
 ## The death toll
 

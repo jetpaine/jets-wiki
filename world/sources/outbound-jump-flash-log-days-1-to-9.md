@@ -15,7 +15,7 @@ kind: "Source"
 | **Author** | Amateur drive-flash observers |
 | **Date** | Compiled Day 10, 1 AE |
 | **Origin** | [Elysian](../factions/elysian.html) |
-| **Grade** | **C3** ([?](../help/sourcing.html#grading)) |
+| **Grade** | **D3** ([?](../help/sourcing.html#grading)) |
 
 </aside>
 
@@ -27,7 +27,9 @@ Posted to a public observers' board on Day 10, with station times and bearings f
 
 ## Assessment
 
-The method is stated and the raw timings are published, so others can check it. But flashes do not show a ship's name, type or condition. Decoys, drones and broken tracks could inflate or deflate the count, and the compilers have not been independently checked. The compilers have since noted that [several of their stations also report to Skywatch](flash-log-compilers-note-on-shared-stations.html), so the log is not wholly independent of the Skywatch count. Graded C3.
+The method is stated and the raw timings are published, so others can check it. But flashes do not show a ship's name, type or condition. Decoys, drones and broken tracks could inflate or deflate the count, and the compilers have not been independently checked. The compilers have since noted that [several of their stations also report to Skywatch](flash-log-compilers-note-on-shared-stations.html), so the log is not wholly independent of the Skywatch count.
+
+One compiler, Corin Ashdown, [wrote in support of the Moot in 3 BE and in 2 BE withdrew](observers-board-retraction-of-2-be.html) a joined-track count of nineteen ships that was really seven. The same joining method is used here. This does not show the Day 10 timings are wrong; they are published and can be checked. Until they are, regraded D3.
 
 ## Text
 
@@ -37,4 +39,7 @@ The method is stated and the raw timings are published, so others can check it. 
 
 - *Day 10, 1 AE.* Initial assessment, C3.
 - *Day 10, 1 AE.* Noted the compilers' statement that some stations are shared with Skywatch. C3 retained.
+- *Day 10, 1 AE.* One compiler, Teodor Brask, signed the [Open letter on a Northwestern voice, 2 BE](open-letter-on-a-northwestern-voice-2-be.html). A possible sympathy to weigh; the published timings can still be checked. C3 retained.
+- *Day 10, 1 AE.* Regraded C3 to D3 on the compiler's Northwestern ties and earlier retraction.
+- *Day 10, 1 AE.* Regraded D3 after the 2 BE retraction by compiler Corin Ashdown and their earlier pro-Moot writing.
 {% endraw %}

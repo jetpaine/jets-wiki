@@ -29,6 +29,13 @@ Defence Command reported the figure.[^defence] The photographed claims return gi
 
 The Skywatch tally and station log are one network.[^tally][^stations] The jump-flash log was compiled by a different group, but partly from stations that also report to Skywatch.[^flash][^shared] **Witnesses: two groups, not fully independent.**
 
+## Arrivals in the Kuiper Belt
+
+A water depot's intercepted accounts and an unnamed hauler's watch log both report ships coming in.[^slate][^watch] Both are Belter, both reached Earth by radio on Day 10, and neither writer is named. Nobody has shown that they are separate from each other, or that the ships seen are warships. **Witnesses: up to two, neither identified.**
+
+[^slate]: [Water-depot slate from the Kuiper Belt, Days 9 and 10](../sources/water-depot-slate-from-the-kuiper-belt-days-9-and-10.html). Grade D3.
+[^watch]: [Unnamed ice hauler's watch log, Day 5](../sources/unnamed-ice-hauler-s-watch-log-day-5.html). Grade F3.
+
 ## Four trillion dead
 
 One message carried by Cairn Relay.[^cairn] The keepers' log extract describes how it arrived, not whether it is true.[^log] See [The four trillion figure](the-four-trillion-figure.html). **Witnesses to the number: one, unnamed.**

@@ -36,4 +36,5 @@ Evidence of what people are saying, not of what happened to the ships. The colum
 ## Assessment history
 
 - *Day 10, 1 AE.* Initial assessment, C3.
+- *Day 10, 1 AE.* The [corrections file](harbour-gazette-corrections-file-4-be-to-1-be.html) shows the column once repeated an unfounded stall rumour. C3 retained, as evidence of talk only.
 {% endraw %}

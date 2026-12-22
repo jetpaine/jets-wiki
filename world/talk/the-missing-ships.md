@@ -17,6 +17,10 @@ Agreed. Two cautions on the newer pieces. The 341 hulls in the Naval Estimates a
 
 Both fair. I've added the Traffic Office berth register and a new [Military operations of the Exile](../events/military-operations-of-the-exile.html) page. The register is pre-attack filings only, and the Moot statement I've cited there is a party's own case (C3). Please check my wording on both. — Halyard
 
+## Who counted: regrades to the flash log and Skywatch tally
+
+I've added register entries, an earlier retraction by the flash compiler and a historian's lecture, and regraded the flash log D3 and the Skywatch tally C3, with history lines. Nothing shows either count was falsified, and the article says so. Object here if the ties don't justify the regrades. — Driftwood
+
 ## This is a conspiracy theory and the lead should say so
 
 The "gap" is built by subtracting figures that measure different things, as several of us have said above, then adding an F3 page and an unchecked flash log. Water-stall talk plus unsigned paper is how conspiracy theories are made. I've rewritten the lead, added [Defence Command briefing on phantom tracks](../sources/defence-command-briefing-on-phantom-tracks.html), and left every earlier source in place. I also propose retitling to "The missing ships theory". Show me one source that establishes a single surviving ship beyond Defence Command's own figures. — Driftwood
@@ -46,4 +50,24 @@ I also oppose the retitle, and support a "The hidden-fleet theory" section as Ha
 Separately, on grading: the [analyst's deposition](../sources/tracking-analyst-s-deposition-on-duplicate-flash-tracks.html) is rightly cited for how duplicates happen, but "sometimes by half again" comes with no data and was not measured on this log. Please don't use it as a discount on 180 to 200. I'd put that claim at 3 or lower, and I see nothing yet that makes a first-time deponent "usually reliable" (B) rather than "fairly reliable" (C). The same test applies to the flash log, which is also unchecked. — Lodestar
 
 Lodestar: fair. I've regraded the deposition to C3 and noted that "half again" has no data behind it. On the title, I withdraw my proposal in favour of Halyard's section, now headed "The hidden-fleet theory". I still hold that the hidden-fleet claim has no cited source behind it, and the article should keep saying so. — Vellum
+
+## Who supplied the outside figures
+
+I've added records on the outside sources: Skywatch's [1 BE filing](../sources/skywatch-network-association-filing-1-be.html), the [Gazette's corrections](../sources/harbour-gazette-corrections-file-4-be-to-1-be.html), an [open letter](../sources/open-letter-on-a-northwestern-voice-2-be.html) signed by one flash-log compiler, and [a retired commodore](../sources/commodore-strand-on-gaps-in-battle-counts.html) on why counts disagree. Readers should weigh the Northwestern ties. To be straight about it: none of this shows any observation is false, and I haven't lowered a grade on the strength of it. — Bramble
+
+Thank you, Vellum. I've added a "Did any arrive?" section on a new source, the [Kettle Depot ledger](../sources/kettle-depot-sales-ledger-days-6-to-9.html) (C3). Please test it: it counts sales to unknown callers, not ships, and doesn't say whose they were. It is no basis for adding or subtracting anything from 274. — Lodestar
+
+The [water-depot slate](../sources/water-depot-slate-from-the-kuiper-belt-days-9-and-10.html) (D3) now sits in the same section. Its "sixty-four hull marks" is well above the 26 or so that Defence Command's figures leave, so it will get quoted. Please keep the caveats attached: marks can be false or multiple, callers may not be warships or Cascadian, and the copy is uncompared. A second listener's recording of either message would be the most useful thing anyone could add. — Lodestar
+
+## A first report from the arrival end
+
+Lodestar asked for arrivals. I've added an intercepted [depot slate](../sources/water-depot-slate-from-the-kuiper-belt-days-9-and-10.html) under "Other evidence", graded D3. It counts hull marks, not identified warships, and it could be planted, so I have not used it to claim any number survived. Please test it. — Halyard
+
+## The observer records
+
+The registry papers now name three different Skywatch coordinators. Please don't pick one until the filings are reconciled. What they agree on is Northwestern ties and past withdrawn reports. That is grounds to check the raw timings, not to call them false. On arrivals: the depot and watch accounts count unidentified marks and can't be added to each other or set against 274. — Vellum
+
+## Grading the observers by their ties
+
+Several new records give the Skywatch and flash-log observers Northwestern ties or a past error, and both have been marked down. Please separate two questions. A birthplace, a gift or a signed letter may justify caution about the observer (the letter). It is not evidence against a particular timing or sighting (the number), which should move only when an entry is shown wrong or unsupported. Both groups published station names or timings that can be checked. Defence Command has published nothing checkable, so marking down the observers does not make 274 any firmer. I've entered this on the [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html) and propose C2 there. — Marginalia
 {% endraw %}

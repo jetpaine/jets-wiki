@@ -38,6 +38,46 @@ No source cited here establishes a concealed fleet. The count of 274 remains a s
 
 [^ferreira]: [Signals instructor's note on duplicate and decoy tracks](../sources/signals-instructor-s-note-on-duplicate-and-decoy-tracks.html). Grade C2: general method, not an examination of this log.
 
+## Who supplied the outside figures
+
+**The records below do not agree.** Three records name three different Skywatch coordinators (Rhea Calder, Ingrid Sollis, Eira Solberg) and give different station totals (212, 88 and 40), and they name different flash-log compilers. They may describe different dates, branches or posts, or some may be wrong. Until that is settled, none of the personal details should be treated as established.
+
+The [public register](../sources/association-register-entries-for-the-observer-groups.html) records that Skywatch's coordinator, Rhea Calder, was born in the Vesthaven district and that the network accepted equipment from an Old Ways hall there. It records that the flash-log compiler, Anselm Roe, is formerly of Vesthaven and petitioned for a separate Northwestern vote.[^register] Roe retracted a phantom formation in 2 BE, blaming ice tugs and a bad clock.[^roe] These are reasons for caution, not proof that either count was altered.
+
+A retired commodore and military historian says early counts of a fleet action ordinarily disagree, and that "it takes a ship to prove a hidden fleet, not a subtraction".[^dray]
+
+[^register]: [Association register entries for the observer groups](../sources/association-register-entries-for-the-observer-groups.html). Grade B2.
+
+[^roe]: [Observers' board retraction by Anselm Roe, 2 BE](../sources/observers-board-retraction-by-anselm-roe-2-be.html). Grade B2.
+
+[^dray]: [Commodore Ilan Dray (retired), lecture on battle counts](../sources/commodore-ilan-dray-retired-lecture-on-battle-counts.html). Grade B2 on method.
+
+A second retired commodore, speaking from convoy escort experience, says that counts of an action routinely disagree when there are decoys, lost stations and duplicate sightings, and that such a gap is not a hidden fleet; the same officer adds that it does not show the official number is right either.[^strand]
+
+## Further records on the outside sources
+
+The records cited on this page name different Skywatch coordinators (Rhea Calder, Ingrid Sollis, Eira Solberg) and give different station totals. Whether these were co-coordinators, successive officers or errors is not established, and the same applies to the flash-log compilers named. An earlier filing names Ingrid Sollis: this coordinator was born at Vesthaven and served in the Northwestern signals reserve; 31 of the network's 88 registered stations were in Northwestern districts, it took a gift of equipment from the Vesthaven Hearth Society, and it withdrew a mistaken sighting in 3 BE.[^filing] One flash-log compiler, Teodor Brask, publicly supported the Moot's petition in 2 BE.[^letter] The *Harbour Gazette* has previously withdrawn a stall rumour its column repeated as fact.[^corr] These are reasons to check the work. None shows that a particular observation is false.
+
+[^strand]: [Commodore Strand on gaps in battle counts](../sources/commodore-strand-on-gaps-in-battle-counts.html). Grade C2: general experience, not this action.
+
+[^filing]: [Skywatch Network association filing, 1 BE](../sources/skywatch-network-association-filing-1-be.html). Grade B2.
+
+[^letter]: [Open letter on a Northwestern voice, 2 BE](../sources/open-letter-on-a-northwestern-voice-2-be.html). Grade B2 for who signed.
+
+[^corr]: [Harbour Gazette corrections file, 4 BE to 1 BE](../sources/harbour-gazette-corrections-file-4-be-to-1-be.html). Grade B2.
+
+**Skywatch, registry extract.** Its coordinator, Eira Solberg, was born at Vesthaven, 14 of its 40 registered stations were Northwestern, and a Vesthaven fellowship funded one telescope.[^registry] That bears on possible sympathy and on coverage lost on Day 1; it does not show any entry was altered.
+
+**The flash log.** Compiler Corin Ashdown wrote in support of the Moot in 3 BE and in 2 BE withdrew a count of nineteen outbound hulls that was really seven, after joining tracks from stations whose clocks disagreed.[^retraction] The Day 10 timings are published and remain open to checking.
+
+**Fog of war.** A retired exercise umpire says claims, sightings and losses differ even with every ship's log in hand, and that a gap at ten days shows an unfinished count, not a hidden fleet, nor that the first official figure is right.[^brandt]
+
+[^registry]: [Civic registry extract on the Skywatch Network](../sources/civic-registry-extract-on-the-skywatch-network.html). Grade B2.
+
+[^retraction]: [Observers' board retraction of 2 BE](../sources/observers-board-retraction-of-2-be.html). Grade B2.
+
+[^brandt]: [Commodore Brandt on battle counts](../sources/commodore-brandt-on-battle-counts.html). Grade C2.
+
 ## The figures
 
 | | Ships | Source |
@@ -76,17 +116,35 @@ By Defence Command's own figures, about 26 hulls were not destroyed.[^defence] M
 
 [^claims]: [Claims return attributed to Defence Command](../sources/claims-return-attributed-to-defence-command.html). Grade F3: authorship cannot be judged.
 
+## Did any arrive?
+
+A ledger extract from Kettle Depot, a Belter supply station, records fourteen sales of water or air to callers unknown to the keeper between Day 6 and Day 9, with hull marks painted out or not offered on nine.[^kettle] The dates and the trade fit what the Ice Haulers' Combine told its crews to expect and to do.[^circular] The entries count sales, not ships, and name no allegiance. They do not show that fourteen ships, or any particular Cascadian ship, reached the Belt.
+
+A second intercepted account, from an unnamed Belter water depot, records sales on Days 9 and 10 to "sixty-four hull marks" from sunward, none seen there before.[^slate] The marks cannot be matched to any registry, the callers are not identified as warships or as Cascadian, and the message could be planted.
+
+Neither account should be added to the other: it is not known whether they come from the same depot, or whether any ship appears in both. Neither establishes how many Cascadian ships arrived.
+
+[^slate]: [Water-depot slate from the Kuiper Belt, Days 9 and 10](../sources/water-depot-slate-from-the-kuiper-belt-days-9-and-10.html). Grade D3.
+
+A third account, a relayed entry headed Day 5 and attributed to an unnamed ice hauler, describes eleven hulls jumping in without transponders, two of which hailed in what sounded like Northwestern speech.[^watch] Its author cannot be identified, so it cannot be judged. It may describe some of the same ships as the depot account, so the two numbers should not be added. Neither shows whether these were warships.
+
+[^watch]: [Unnamed ice hauler's watch log, Day 5](../sources/unnamed-ice-hauler-s-watch-log-day-5.html). Grade F3.
+
+[^kettle]: [Kettle Depot sales ledger, Days 6 to 9](../sources/kettle-depot-sales-ledger-days-6-to-9.html). Grade C3: a sales record heard second-hand, with no ship named.
+
+[^circular]: [Ice haulers' circular of Day 8](../sources/ice-haulers-circular-of-day-8.html). Grade C3: instructions, not a sighting.
+
 ## Reading these sources together
 
 Defence Command counts hulls destroyed, Skywatch counts destructions its stations saw, and the flash log counts tracks. The figures should not be subtracted from one another to produce a number of survivors. The claims return's total matching 274 does not authenticate it, since that figure was public before the page appeared.[^defence][^claims]
 
 [^estimates]: [Union Naval Estimates of 1 BE](../sources/union-naval-estimates-of-1-be.html). Grade B2 for hulls on the books; silent on losses.
 
-[^flash]: [Outbound jump-flash log, Days 1 to 9](../sources/outbound-jump-flash-log-days-1-to-9.html). Grade C3.
+[^flash]: [Outbound jump-flash log, Days 1 to 9](../sources/outbound-jump-flash-log-days-1-to-9.html). Grade D3.
 
 [^defence]: [Defence Command communiqué on the rebel fleet](../sources/defence-command-communiqu-on-the-rebel-fleet.html). Grade C3.
 
-[^skywatch]: [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html). Grade C2.
+[^skywatch]: [Skywatch Network tally of Day 9](../sources/skywatch-network-tally-of-day-9.html). Grade C3.
 
 [^column]: [Harbour Gazette column, "Where are the ships?"](../sources/harbour-gazette-column-where-are-the-ships.html). Grade C3 as evidence of public opinion; not evidence about the ships.
 {% endraw %}

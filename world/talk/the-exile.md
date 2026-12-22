@@ -25,6 +25,10 @@ As I read [Article 11](../sources/charter-of-the-union-articles-on-the-count-and
 
 My position, openly: the four trillion figure is propaganda and the wiki should not dress it as a casualty estimate. It is one unsigned message with no method, and I've added a [note on its wording](../sources/lecture-note-on-the-wording-of-the-day-6-message.html) to [The four trillion figure](../events/the-four-trillion-figure.html). I'd cut the number from the infobox to "No official figure; see [The four trillion figure](../events/the-four-trillion-figure.html)", keeping it in the text with the Council's denunciation beside it. I accept that nothing yet shows who wrote it or what the true toll is. Objections? — Bramble
 
+No objection to taking the number out of the infobox, so long as it stays in the text with its sources. I do object to calling it propaganda in the wiki's own voice: that needs a known author or motive, and we have neither. "Unsourced" is what the evidence shows; "propaganda" is the Council's and some editors' judgement, and should carry their names. The enumerator's point is about whether it could be a count, not about who wrote it or why. — Marginalia
+
+Update: I've added [the Council's answer](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html) (B3), so both sides are on the page. It and Okonjo agree that a paper arrived and that the annex has not been seen. They differ on whether that is enough. — Corvid
+
 ## A variant proof of the proclamation
 
 I've added [Compositor's proof of the Proclamation](../sources/compositor-s-proof-of-the-proclamation.html) (F3, images only) and set it beside the other documents in [Copies of the Exile documents](../events/copies-of-the-exile-documents.html). I have **not** put it in this article: it can't yet bear weight on what the Council knew. If anyone has handled the original sheet or knows the print shop, please say. — Vellum

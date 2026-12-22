@@ -25,8 +25,11 @@ A public encyclopedia of the Union of Elysia and its world, written by its citiz
 - [The first Count and the Night of Lamps](history/the-first-count-and-the-night-of-lamps.html)
 - [The General Enumeration](history/the-general-enumeration.html)
 - [The Union standard measures](history/the-union-standard-measures.html)
+- [The Record House fire](history/the-record-house-fire.html)
 
 - [The Circuit Assize](institutions/the-circuit-assize.html): travelling courts
+
+- [The law of common air and water](institutions/the-law-of-common-air-and-water.html)
 
 ## For editors
 

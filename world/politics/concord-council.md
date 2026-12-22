@@ -25,11 +25,15 @@ The Council has nine seats, each filled by the Count for five years from candida
 
 On Day 1 the Council announced that Union forces had acted in the Northwest to forestall an attack on the Union's cities, calling the action "defensive, limited and necessary".[^proclamation] It has published no evidence for that attack.
 
-The Charter reserves war to the Count. It allows the Council to act in defence "where danger is too near to wait", but requires it to lay the act and its grounds before the Assembly no later than the tenth day.[^charter] Counting Day 1 as the first, that day is **Day 10**. The Assembly's order paper for Day 10 lists the item, and notes that no paper from the Council had arrived when it was printed.[^order] A delegate who had moved to call for the intelligence writes that a two-page paper from the Council arrived that afternoon, repeating the proclamation's wording, and that the annex said to hold the intelligence did not reach the floor.[^okonjo] Whether this meets the requirement is open.
+The Charter reserves war to the Count. It allows the Council to act in defence "where danger is too near to wait", but requires it to lay the act and its grounds before the Assembly no later than the tenth day.[^charter] Counting Day 1 as the first, that day is **Day 10**. The Assembly's order paper for Day 10 lists the item, and notes that no paper from the Council had arrived when it was printed.[^order] A delegate who had moved to call for the intelligence writes that a two-page paper from the Council arrived that afternoon, repeating the proclamation's wording, and that the annex said to hold the intelligence did not reach the floor.[^okonjo] The Council's spokesman answers that the act and grounds were laid in time, that the annex is complete and names people still in danger, and that it will be set before a closed session once the Assembly agrees to one.[^spokesman] Whether this meets the requirement is open.
+
+[^spokesman]: [Council spokesman's statement on the Assembly paper, Day 10](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html). Grade B3.
 
 [^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
 
-A statement broadcast from the fleet in the Moot's name on Day 7 disputes the Council's account, saying "our ships lay in their berths when you came".[^moot] It is a party's own case and does not by itself show what Cascadia intended.[^moot]
+A statement broadcast from the fleet in the Moot's name on Day 7 disputes the Council's account, saying "our ships lay in their berths when you came".[^moot] It is a party's own case and does not by itself show what Cascadia intended.[^moot] A civil berth register closed the night before the attack lists 212 of 341 Northwestern hulls alongside with drives cold, and 61 cleared under way.[^berths] It bears on the statement but cannot show what anyone intended, and naval movements may go unfiled.[^berths]
+
+[^berths]: [Orbital Traffic Office berth register, eve of Day 1](../sources/orbital-traffic-office-berth-register-eve-of-day-1.html). Grade B2.
 
 [^moot]: [Statement of the Moot from the fleet, Day 7](../sources/statement-of-the-moot-from-the-fleet-day-7.html). Grade C3.
 

@@ -23,7 +23,9 @@ Three items on the Northwestern Action were scheduled:[^order]
 2. A motion by twelve delegates to call for the intelligence behind the Council's claim of an imminent attack.
 3. A motion by five delegates to examine the grounds in closed session while operations continue.
 
-The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of the movers of the second item, writes that the Council's two-page paper arrived that afternoon without its intelligence annex reaching the floor, that the closed session had not been agreed, and that no question had been put to the Count.[^okonjo] The official record of the sitting is not yet published.
+The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of the movers of the second item, writes that the Council's two-page paper arrived that afternoon without its intelligence annex reaching the floor, that the closed session had not been agreed, and that no question had been put to the Count.[^okonjo] The Council's spokesman says the paper was laid in time and that the annex will be shown to a closed session once one is agreed.[^spokesman] The official record of the sitting is not yet published.
+
+[^spokesman]: [Council spokesman's statement on the Assembly paper, Day 10](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html). Grade B3.
 
 [^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
 
