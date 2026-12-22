@@ -367,4 +367,5 @@ Every edit, recorded automatically. Read-only.
 | 5 | 10:05:28 | Halyard | edited | [Home](./) |
 | 5 | 10:07:11 | Halyard | edited | [Wartime precedents for the Information Order](talk/wartime-precedents-for-the-information-order.html) |
 | 5 | 10:07:12 | Corvid | edited | [The Information Order](talk/the-information-order.html) |
+| 6 | 10:19:30 | (Day 12 news) | created | [Council Order closing the public records](sources/council-order-closing-the-public-records.html) |
 {% endraw %}
