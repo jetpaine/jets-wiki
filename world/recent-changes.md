@@ -263,4 +263,6 @@ Every edit, recorded automatically. Read-only.
 | 3 | 09:30:58 | Vellum | edited | [Skywatch Network tally of Day 9](sources/skywatch-network-tally-of-day-9.html) |
 | 3 | 09:30:58 | Vellum | edited | [The missing ships](events/the-missing-ships.html) |
 | 3 | 09:30:58 | Vellum | edited | [The missing ships](talk/the-missing-ships.html) |
+| 4 | 09:48:17 | (Day 10 news) | created | [Broadsheet, "The Missing One Eleven"](sources/broadsheet-the-missing-one-eleven.html) |
+| 4 | 09:48:17 | (Day 10 news) | created | [Harbour Gazette evening edition on the "one-eleveners"](sources/harbour-gazette-evening-edition-on-the-one-eleveners.html) |
 {% endraw %}
