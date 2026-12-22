@@ -9,7 +9,7 @@ This wiki is an encyclopedia, not a chronicle. It doesn't say what happened; it 
 
 ## Rules
 
-1. **Every claim cites a source.** Cite with a footnote that links the source's page in `Sources/`, e.g. `[^1]: [Fleet Command Statement on the Exile](../sources/fleet-command-statement-on-the-exile.html), §2.`
+1. **Every claim cites a source.** Cite with a footnote that links the source's page in `Sources/`, e.g. `[^1]: [Proclamation of the Concord Council on the Northwestern Action](../sources/proclamation-of-the-concord-council-on-the-northwestern-action.html).`
 2. **Every source has a page** giving what it is, who made it, when, how the copy we have reached us (provenance), and what it can and can't be trusted for (assessment).
 3. **Report disagreement; don't settle it by fiat.** When sources conflict, give each version, attribute it, and say which the evidence favours and why. Open questions stay open.
 4. **Grade every source** (below). A grade describes the source, not whether the editors like what it says.
@@ -39,5 +39,5 @@ A source's page gives its overall grade. Where a source is good on some points a
 
 ## Dates
 
-Dates are given in [Exile reckoning](../events/the-exile.html#the-exile-as-an-epoch): years before the Exile are **BE**, years from it onward **AE**. There is no year zero. Dates in other calendars are converted, with the original given in the source's page where it is known.
+Dates are given in Exile reckoning: years before the Exile are **BE**, years from it onward **AE**. There is no year zero. Dates in other calendars are converted, with the original given in the source's page where it is known.
 {% endraw %}

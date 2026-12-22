@@ -25,28 +25,21 @@ The name or details of this entry aren't final yet.
 
 ## Overview
 
-The **Belters** are the people of the [Kuiper Belt](../territories/kuiper-belt.html). The record of them on the Exile is small: a relay station's published log[^cairn] and radiation counter readings,[^counter] and part of one open meeting.[^anchorage] None of these shows a single Belt government, and no source yet says who, if anyone, can speak for the Belters as a whole.
+**Belters** is the name for people living beyond Earth; the [Kuiper Belt](../territories/kuiper-belt.html) is listed as their territory. This article does not yet cover their history or how they govern themselves.
 
-### Before the Exile
+### The war
 
-A memoir in the name of Ilse Marrow, a Belter water factor, [Nine Years at the Water Exchange](../sources/nine-years-at-the-water-exchange.html), was formerly cited here for trade and daily contact between Belters and the Concord. It has since been identified as historical fiction by an editor and is evidence of neither.[^marrow]
+No statement speaking for all Belters is on record here. The Outer Haulers' Combine, a crews' association, has told its members to sell air and water to ships from Earth at the posted rate, to carry nothing for them, and to treat the war as not theirs.[^haulers] A notice attributed to Defence Command warns outer stations that supplying or sheltering rebel ships will count as joining them.[^notice] Whether the Combine had received it is not known.
 
-An unsigned circular of 2 BE to Belter water and ore factors treated the quarrel between Cascadia and the Concord as a risk to contracts. It reported both sides' claims, took neither, and advised members to arrange to be paid whichever prevailed.[^circular]
+[^notice]: [Defence Command notice to outer stations](../sources/defence-command-notice-to-outer-stations.html). Grade C3.
 
-### The Belters and the Exile
+[Cairn Relay](../sources/cairn-relay-broadcast-of-day-6.html), a Belter station, carried the earliest known message giving a death toll of about four trillion.[^cairn] The station's notice says it neither checks nor endorses what it carries,[^carriage] so the figure should not be described as a Belter estimate. The keepers have since posted a log extract saying the message arrived from a sunward direction with no sender's mark and that they did not compose it.[^log] See [The four trillion figure](../events/the-four-trillion-figure.html).
 
-Belter stations heard of [The Exile](../events/the-exile.html) within hours; Cairn Relay received the Concord Proclamation about five hours after it was first broadcast.[^cairn] According to the relay's extracts, on Day 4 the Concord told stations of the Belt that it would make no claim on those who gave the evacuees water or repair, so long as no arms were furnished to them.[^cairn]
+[^log]: [Cairn Relay traffic log extract for Day 6](../sources/cairn-relay-traffic-log-extract-for-day-6.html). Grade C3.
 
-On Day 10 the same station reported sharp radiation bursts from the direction of Earth, many hundreds a day from Day 5, which its operators took to be nuclear weapons. The reading is theirs and unchecked, and the counter was built to warn of solar storms.[^counter]
-
-The [Cascadian Fleet](../territories/cascadian-fleet.html) set course for the belt on Day 3.[^halcyon] At a meeting at Haumea Anchorage on Day 9, one speaker held that any ship needing water should get it, another asked who would go short if 410,000 people had to be supplied, and a third doubted the Concord's assurances.[^anchorage] The recording ends before any decision.
-
-[^marrow]: [Nine Years at the Water Exchange](../sources/nine-years-at-the-water-exchange.html). Grade E5: historical fiction by Marginalia; the statement it is cited for is unsupported by it.
-[^circular]: [Belt factors' circular on Northwestern contracts](../sources/belt-factors-circular-on-northwestern-contracts.html). Grade C3.
-[^cairn]: [Cairn Relay traffic log](../sources/cairn-relay-traffic-log.html). Grade B3.
-[^counter]: [Cairn Relay radiation counter readings](../sources/cairn-relay-radiation-counter-readings.html). Grade C3.
-[^anchorage]: [Haumea Anchorage open channel](../sources/haumea-anchorage-open-channel.html). Grade C3.
-[^halcyon]: [Log of the CFS Halcyon](../sources/log-of-the-cfs-halcyon.html). Grade B2.
+[^haulers]: [Ice haulers' circular of Day 8](../sources/ice-haulers-circular-of-day-8.html). Grade C3.
+[^cairn]: [Cairn Relay broadcast of Day 6](../sources/cairn-relay-broadcast-of-day-6.html). Grade D4.
+[^carriage]: [Cairn Relay standing notice on carriage](../sources/cairn-relay-standing-notice-on-carriage.html). Grade B2 for the station's practice only.
 
 ## Related
 

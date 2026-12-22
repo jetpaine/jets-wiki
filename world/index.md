@@ -5,19 +5,23 @@ section: "Wiki"
 kind: "Home"
 ---
 {% raw %}
-The encyclopedia of the game's world. Pages are built from the lore editor's data; write the articles here.
-
-## Featured article
-
-**[The Exile](events/the-exile.html)**: the Elysian attack on the Cascadian homeland and the flight of the fleet from Earth, from which Cascadians count their years.
+A public encyclopedia of the Union of Elysia and its world, written by its citizens.
 
 ## Current events
 
-- [The war between Elysia and Cascadia](events/the-war-between-elysia-and-cascadia.html): how the conflict came about
-- [The lift from Skagen](events/the-lift-from-skagen.html)
-- [The twenty-six missing ships](events/the-twenty-six-missing-ships.html)
-- [Casualties and counts of the Exile](events/casualties-and-counts-of-the-exile.html)
-- [Fighting on Earth after the departure](events/fighting-on-earth-after-the-departure.html)
+- **[The Exile](events/the-exile.html)**: the Northwestern Action against Cascadia, the Cascadian retaliation, and the expulsion of the Cascadian government from Earth.
+- [The missing ships](events/the-missing-ships.html)
+- Union politics: [Concord Council](politics/concord-council.html) · [Assembly of Delegates](politics/assembly-of-delegates.html) · [Plenary Count](politics/plenary-count.html)
+- [Home front](events/home-front.html): households, work and towns
+- [Copies of the Exile documents](events/copies-of-the-exile-documents.html)
+- [The four trillion figure](events/the-four-trillion-figure.html): where the death toll number comes from
+
+## History and institutions
+
+- [The Plenary Count](institutions/the-plenary-count.html): how the citizens of the Union make law
+- [The Plenary Count: tellers and custom](history/the-plenary-count.html)
+- [The first Count and the Night of Lamps](history/the-first-count-and-the-night-of-lamps.html)
+- [The General Enumeration](history/the-general-enumeration.html)
 
 ## For editors
 

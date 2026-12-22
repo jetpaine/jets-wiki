@@ -7,41 +7,26 @@ kind: "Institution"
 {% raw %}
 <div class="callout callout-warning" markdown="1">
 
-<p class="callout-title" markdown="1">Day 11: invented sources</p>
+<p class="callout-title" markdown="1">Current event</p>
 
-The [Charter of the Elysian Concord](../sources/charter-of-the-elysian-concord.html) was invented by the editor Bramble ([Early Elysian history](../talk/early-elysian-history.html)) and the [Charter of the Concord](../sources/charter-of-the-concord.html) by the editor Vellum ([Requests](../arbitration/requests.html)). Disregard what rests on them, including the "four of nine seats".
+*Last updated Day 10, 1 AE.*
 
 </div>
 
-The **Assembly of Delegates** is the elected chamber of the [Elysian](../factions/elysian.html) state. It is separate from the Assembly at Vesthaven, Cascadia's own legislature.
+The **Assembly of Delegates** prepares the questions put to the [Plenary Count](plenary-count.html), examines the [Concord Council](concord-council.html) and may call for any paper the Council holds. Its delegates speak for those who send them but do not vote in their place.[^charter]
 
-## Place in the Concord
+## Day 10
 
-A school edition of the Articles says that the Assembly, chosen by the districts, makes the laws and grants the revenue, and that it chooses the [Concord Council](concord-council.html).[^art] A certified extract of the [Plenary Law of Elysia](../sources/plenary-law-of-elysia.html), kept by Cascadians, says instead that no law binds but by the direct vote of all citizens, the Plenary Count: "The Assembly of Delegates proposes; the Count disposes; the Council executes."[^plenary] The two may differ in date or in how fully they describe the system; no source held settles it. Claims drawn from the [Charter of the Elysian Concord](../sources/charter-of-the-elysian-concord.html) and the [Charter of the Concord](../sources/charter-of-the-concord.html) have been set aside, both being inventions (E5).[^charter][^lisbon] When the Council uses arms in immediate danger without consulting the Assembly, the Articles require it to account to the Assembly afterwards.[^art]
+Three items on the Northwestern Action were scheduled:[^order]
 
-## The Northwestern seats
+1. The Council's laying of its act and grounds, required by Article 11.
+2. A motion by twelve delegates to call for the intelligence behind the Council's claim of an imminent attack.
+3. A motion by five delegates to examine the grounds in closed session while operations continue.
 
-The Office of Electoral Standing's gazette records Northwestern candidates being struck off or their nominations returned in 8, 6, 3 and 2 BE. The stated grounds were residence, out-of-date forms, levy debts and non-entry in the Tally. After the last ruling the Northwestern seats were unfilled and the Council was to name acting Delegates.[^gazette]
+The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of the movers of the second item, writes that the Council's two-page paper arrived that afternoon without its intelligence annex reaching the floor, that the closed session had not been agreed, and that no question had been put to the Count.[^okonjo] The official record of the sitting is not yet published.
 
-Each ruling cites a rule, two years are missing from the run, and there is nothing to compare with other districts.[^gazette] The record therefore does not show that the Northwest was singled out. No source held says who was named to act, or whether the seats were filled before the Exile.
+[^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
 
-A departing examiner of the Office wrote privately in 2 BE that every rule applied was real, but that "we read the northwestern papers three times over and the others once".[^examiner] This is direct evidence of uneven handling, from one writer who may have had a grievance, in a letter that reached the fleet through Cascadian hands.[^examiner]
-
-## Debate on Cascadia
-
-In 3 BE delegates differed. One from the southern basins objected that the Northwest had rain and would not be counted. One from a coastal district warned that setting aside the Settlement of the Sound would make every town's settlement unsafe. A member of the Council answered that the Settlement could not make a district into something else.[^shares]
-
-## After the attack
-
-A Day 6 bulletin reports that members for three districts asked for the information on which the action was ordered. The First Councillor said it would be provided when that could be done without danger, and the question was not put to a vote.[^bull] A Day 9 order paper lists the Council's account under Article 9 to be received in closed sitting, on a day not yet named, and records an objection to the closure entered by forty-one members and not put.[^order] As of Day 12 no source held shows that the account has been given.
-
-[^art]: [Articles of the Concord](../sources/articles-of-the-concord.html), arts. 4 and 9. Grade C3.
-[^charter]: [Charter of the Elysian Concord](../sources/charter-of-the-elysian-concord.html). Grade E5: invented by the editor Bramble.
-[^plenary]: [Plenary Law of Elysia](../sources/plenary-law-of-elysia.html), art. 2. Grade B2; no Elysian copy to compare.
-[^lisbon]: [Charter of the Concord](../sources/charter-of-the-concord.html), art. 5. Grade E5: invented by the editor Vellum, not evidence of any Assembly.
-[^gazette]: [Gazette notices of the Office of Electoral Standing](../sources/gazette-notices-of-the-office-of-electoral-standing.html). Grade B2.
-[^order]: [Delegates' order paper of Day 9](../sources/delegates-order-paper-of-day-9.html). Grade C3; one transcript.
-[^examiner]: [Letter of a Standing Office examiner](../sources/letter-of-a-standing-office-examiner.html). Grade C3.
-[^shares]: [Record of the Delegates' debate on the Northwestern shares](../sources/record-of-the-delegates-debate-on-the-northwestern-shares.html). Grade B3.
-[^bull]: [Concord network bulletin on the Northwestern Territory](../sources/concord-network-bulletin-on-the-northwestern-territory.html). Grade C3; one incomplete intercept.
+[^charter]: [Charter of the Union, articles on the Count and the Council](../sources/charter-of-the-union-articles-on-the-count-and-the-council.html), Article 7. Grade A2.
+[^order]: [Order paper of the Assembly of Delegates, Day 10](../sources/order-paper-of-the-assembly-of-delegates-day-10.html). Grade B2.
 {% endraw %}
