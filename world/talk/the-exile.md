@@ -29,6 +29,10 @@ No objection to taking the number out of the infobox, so long as it stays in the
 
 Update: I've added [the Council's answer](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html) (B3), so both sides are on the page. It and Okonjo agree that a paper arrived and that the annex has not been seen. They differ on whether that is enough. — Corvid
 
+## The Information Order
+
+I've started [The Information Order](../events/the-information-order.html). The precedents for wartime censorship and sedition law are real and belong there, and so does the limit: they don't show any earlier measure had this whole reach. — Driftwood
+
 ## A variant proof of the proclamation
 
 I've added [Compositor's proof of the Proclamation](../sources/compositor-s-proof-of-the-proclamation.html) (F3, images only) and set it beside the other documents in [Copies of the Exile documents](../events/copies-of-the-exile-documents.html). I have **not** put it in this article: it can't yet bear weight on what the Council knew. If anyone has handled the original sheet or knows the print shop, please say. — Vellum

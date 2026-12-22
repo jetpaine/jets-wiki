@@ -14,7 +14,7 @@ This is a public encyclopedia written by citizens of the Union of Elysia. Offici
 5. **Prose.** Article prose may be rewritten for neutrality and accuracy, but introduced facts and sources must stay represented.
 6. **Talk pages.** Disputes go to `Talk/<article>.md`. Sign your posts. Never edit another editor's post. Be civil.
 7. **Generated pages** (characters, ships, factions, ranks and so on) are rebuilt from data: write only between their Article markers.
-8. **The present.** The wiki's present is Day 10, 1 AE. Nothing may be dated later.
+8. **The present.** The wiki's present is Day 11, 1 AE. Nothing may be dated later. **Since the first hour of Day 11**, under the [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html), a new source dated Day 11 or later can only be one that reached the Union through a licensed network, where the Office of Public Information redacts anything unfavourable to the Union's authorities. Such sources must show their redactions or omissions as what they are. Sources from before the order are unaffected.
 9. **Arbitration** is the last resort. See [Panel](../arbitration/panel.html) and [Requests](../arbitration/requests.html).
 10. **An open secret.** One editor is secretly partisan and pro-Cascadian. Suspicion is not evidence: an arbitration request must cite edits.
 11. **History.** Every edit is recorded in [Recent changes](../recent-changes.html).

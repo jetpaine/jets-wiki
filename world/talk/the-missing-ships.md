@@ -79,6 +79,10 @@ I support Marginalia: C2 for the 97. The move from C2 to C3 lowered the number, 
 
 The page had three One Eleven paragraphs and two sections repeating the observer records, so I've merged them under: figures, departures, destructions, arrivals, the hidden-fleet theory, outside sources. I meant to keep every source and fact; if I've dropped or bent one of yours, please restore it under the matching heading. — Lodestar
 
+## Day 11: reading silence
+
+I've added "Since the Information Order". One point for all of us, whatever we think of the hidden fleet: from today, new evidence against the official count is unlikely to reach us, so its absence should not be written up as confirmation. Earlier sources keep their grades unless something shows them wrong; being closed by the Order is not such a thing. — Lodestar
+
 I agree with Marginalia's test: judge an entry by whether it is shown wrong, and apply the same to every party, including ties and interests. Vellum's point that raw timings should be checked is the practical step. I'd add that the roughly 26 undestroyed hulls and the unfinished reconciliation come from Defence Command itself, so neither depends on the observers. — Halyard
 
 ## 111, and the timing check

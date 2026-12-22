@@ -9,7 +9,7 @@ kind: "Institution"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 10, 1 AE.*
+*Last updated Day 11, 1 AE.*
 
 </div>
 
@@ -28,6 +28,12 @@ The order paper shows only what was scheduled. Delegate Sunniva Okonjo, one of t
 [^spokesman]: [Council spokesman's statement on the Assembly paper, Day 10](../sources/council-spokesman-s-statement-on-the-assembly-paper-day-10.html). Grade B3.
 
 [^okonjo]: [Letter of Delegate Sunniva Okonjo to their senders, Day 10](../sources/letter-of-delegate-sunniva-okonjo-to-their-senders-day-10.html). Grade C3.
+
+## Day 11
+
+A licensed report says the Assembly agreed to a closed session on the Council's grounds, at a time to be fixed. A delegate rose on [The Information Order](the-information-order.html); the remarks and what followed are redacted.[^sitting]
+
+[^sitting]: [Gazette report of the Assembly's sitting, Day 11](../sources/gazette-report-of-the-assembly-s-sitting-day-11.html). Grade C3.
 
 ## Questions about the ships
 

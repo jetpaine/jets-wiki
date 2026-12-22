@@ -19,6 +19,12 @@ The reader gives her a name, a speech and a custom: it says it is why candles ar
 
 The added name follows the pattern Orlan Teague later described in stories passed between [Water-stalls](water-stalls.html).[^teague]
 
+## In the nursery
+
+A counting rhyme collected by 60 BE has "the old one who sat up beside, wax on her fingers", with no name, speech or Count.[^rhymes] Its wording is close to Varga's memoir,[^varga] but the collection cannot date the rhyme, so it does not show which came first.[^rhymes]
+
+[^rhymes]: [Nursery counting rhymes, a civic library collection](../sources/nursery-counting-rhymes-a-civic-library-collection.html). Grade C3.
+
 ## See also
 
 - [The first Count and the Night of Lamps](the-first-count-and-the-night-of-lamps.html)

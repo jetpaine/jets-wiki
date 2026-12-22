@@ -9,7 +9,7 @@ kind: "Institution"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 10, 1 AE.*
+*Last updated Day 11, 1 AE.*
 
 </div>
 
@@ -36,6 +36,12 @@ A statement broadcast from the fleet in the Moot's name on Day 7 disputes the Co
 [^berths]: [Orbital Traffic Office berth register, eve of Day 1](../sources/orbital-traffic-office-berth-register-eve-of-day-1.html). Grade B2.
 
 [^moot]: [Statement of the Moot from the fleet, Day 7](../sources/statement-of-the-moot-from-the-fleet-day-7.html). Grade C3.
+
+## The Information Order
+
+At the first hour of Day 11 the Council closed every channel of information not subject to redaction by its Office of Public Information, as a measure against "sedition".[^infoorder] It cites its emergency power of defence; whether that power extends so far is open. See [The Information Order](the-information-order.html).
+
+[^infoorder]: [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html). Grade A1 as a record of the order.
 
 ## Timing of the proclamation
 

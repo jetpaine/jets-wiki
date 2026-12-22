@@ -9,7 +9,7 @@ kind: "Event"
 
 <p class="callout-title" markdown="1">Current event</p>
 
-*Last updated Day 10, 1 AE.*
+*Last updated Day 11, 1 AE.*
 
 </div>
 
@@ -18,6 +18,20 @@ kind: "Event"
 ## The "Missing One Eleven"
 
 An unsigned broadsheet of Day 10 claims that 111 rebel ships were never destroyed, and gave the belief the name [the Missing One Eleven](the-missing-one-eleven.html).[^broadsheet] By that evening its followers were being called ["one-eleveners"](the-one-eleveners.html).[^evening] The broadsheet gives no source or method, and its number matches no subtraction of the published figures. The open questions below do not depend on it: the evidence does not show that 111 escaped, and disproving 111 would not settle how many did.
+
+## Since the Information Order
+
+From the first hour of Day 11 the [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html) closed Belter relays, amateur observer boards, unlicensed presses and broadsheets to the Union. It names "false tales of rebel fleets" among the things it calls sedition.[^order] For this question the effect is direct:
+
+- Skywatch, the flash-log observers and the Belter depots, on whose accounts much of this page rests, can send nothing new that a citizen may lawfully receive unless a licensed network carries it.[^order] What they published earlier stays in the record.
+- New figures can arrive only through networks the Office of Public Information may redact.[^order] A lack of new contrary evidence after Day 10 therefore says nothing about whether 274 is right.
+- The first column on the ships in the licensed *Harbour Gazette* appeared with two passages redacted.[^column11] What they said is not known.
+
+The Order does not settle the count. It does not say that any earlier observation was false.
+
+[^order]: [Council Order on Information in Time of War](../sources/council-order-on-information-in-time-of-war.html). Grade A1 as a record of the order; its reasons are the Council's own.
+
+[^column11]: [Harbour Gazette column of Day 11, as licensed](../sources/harbour-gazette-column-of-day-11-as-licensed.html). Grade C3.
 
 ## The figures
 
